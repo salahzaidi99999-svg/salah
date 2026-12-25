@@ -79,7 +79,7 @@ function owl(t, o = {}) {
   const w = S(t * 3) * .05 + m * .25;
   for (const s of [-1, 1]) { g.save(); g.scale(s, 1); g.translate(94, -150); g.rotate(-w - .05); path('M0 -10 C44 20 40 90 4 118 C-18 80 -18 20 0 -10Z', D, 6); g.restore(); }
   el(-42, -176, 47, 47, C, 0, 0); el(42, -176, 47, 47, C, 0, 0); eyes(42, -176, 30, 32, t, 2.1, look, '#7a4a10');
-  for (const s of [-1, 1]) { g.beginPath(); g.arc(s * 42, -176, 41, 0, 7); stroke(6, '#d9a520'); } g.beginPath(); g.moveTo(-6, -178); g.lineTo(6, -178); stroke(6, '#d9a520');
+  if (!o.bare) { const c = o.frame || ['#d9a520', '#d9a520'], w = o.frame ? 10 : 6; for (const s of [-1, 1]) { g.beginPath(); g.arc(s * 42, -176, 41, 0, 7); stroke(w, c[s > 0 ? 1 : 0]); } g.beginPath(); g.moveTo(-6, -178); g.lineTo(6, -178); stroke(w, c[0]); }
   path(`M-15 -150 Q0 -160 15 -150 L0 ${-128}Z`, '#f5a623', 5); if (m > .12) path(`M-11 -138 Q0 ${-130 + 26 * m} 11 -138 L0 -128Z`, '#c97b12', 4);
 }
 function turtle(t, o = {}) {

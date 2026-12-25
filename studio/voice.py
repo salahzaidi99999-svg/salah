@@ -99,7 +99,12 @@ for i, sc in enumerate(L['scenes']):
     here = [l for l in lines if l['scene'] == i]
     for kind, n, off in sc.get('sfx', []):
         s = here[n]['t0'] + off
-        twinkle(s) if kind == 'twinkle' else add(sfx, s, slide(240, 700, .4), .16)
+        if kind == 'twinkle': twinkle(s)
+        elif kind == 'crack':                # زجاج ينكسر
+            n = np.arange(int(.5*SR))/SR; rs = np.random.RandomState(4)
+            add(sfx, s, rs.randn(len(n))*np.exp(-38*n), .16)
+            for f in rs.uniform(2200, 5200, 9): add(sfx, s+rs.uniform(0, .16), np.sin(2*np.pi*f*n)*np.exp(-16*n), .05)
+        else: add(sfx, s, slide(240, 700, .4), .16)
 mix = vo + mus*1.1 + sfx
 mix = np.tanh(mix*1.15); mix *= .89/np.abs(mix).max()
 with wave.open(f'{out}/mix.wav', 'wb') as w:
