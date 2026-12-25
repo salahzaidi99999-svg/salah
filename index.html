@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>shosho dz</title>
-<meta name="claude:search" content="Online shop page for girls' hair scrunchies (chouchou) in Algerian Arabic, all in bright pink. Visitors pick a scrunchie and its colour, fill a cart, enter name, phone and wilaya, and get an order message ready for WhatsApp. Illustrated scrunchies, storefront, landing page, boutique.">
+<meta name="claude:search" content="Online shop page for girls' hair scrunchies (chouchou) in Algerian Arabic: a bright pink page with scrunchies in many colours. Visitors pick a scrunchie and its colour, fill a cart, enter name, phone and wilaya, and get an order message ready for WhatsApp. Illustrated scrunchies, storefront, landing page, boutique.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lalezar&family=Readex+Pro:wght@400;600&display=swap">
 <style>
@@ -75,9 +75,7 @@ nav{display:none}.hero .in{grid-template-columns:minmax(0,1fr);gap:0}.hero .in>d
 </style>
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
-<linearGradient id="fold"><stop offset="0" stop-color="#a8004f" stop-opacity=".42"/><stop offset=".28" stop-color="#a8004f" stop-opacity="0"/><stop offset=".44" stop-color="#fff" stop-opacity=".5"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#a8004f" stop-opacity=".48"/></linearGradient>
-<linearGradient id="tube" x2="0" y2="1"><stop offset="0" stop-color="#a8004f" stop-opacity=".2"/><stop offset=".3" stop-color="#fff" stop-opacity=".16"/><stop offset=".6" stop-color="#a8004f" stop-opacity=".04"/><stop offset="1" stop-color="#a8004f" stop-opacity=".6"/></linearGradient>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs id="defs">
 <radialGradient id="pearl" cx=".35" cy=".3"><stop offset="0" stop-color="#fff"/><stop offset=".6" stop-color="#ffeef5"/><stop offset="1" stop-color="#d79ab8"/></radialGradient>
 <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="3" fill="#fff"/><circle cx="12" cy="12" r="3" fill="#fff"/></pattern>
 <pattern id="vichy" width="14" height="14" patternUnits="userSpaceOnUse"><path d="M0 0h7v14H0zM0 0h14v7H0z" fill="#fff" fill-opacity=".55"/></pattern>
@@ -90,13 +88,13 @@ nav{display:none}.hero .in{grid-template-columns:minmax(0,1fr);gap:0}.hero .in>d
 
 <main id="top">
 <section class="hero"><div class="in"><div>
-<h1>شوشوات وردية تلفت النظر</h1>
+<h1>شوشوات بكل الألوان تلفت النظر</h1>
 <p>ساتان، قطيفة، فيشي وبالفيونكة. خيري الموديل واللون، وديري طلبك في دقيقة.</p>
 <a class="btn" href="#products">شوفي الشوشوات</a></div>
-<svg id="art" viewBox="0 0 640 580" role="img" aria-label="رسم لمجموعة شوشوات وردية"></svg></div></section>
+<svg id="art" viewBox="0 0 640 580" role="img" aria-label="رسم لمجموعة شوشوات ملونة"></svg></div></section>
 
 <section class="band" id="products"><div class="in"><div class="top"><h2>خيري الشوشو تاعك</h2><p>المسي اللون باش تشوفيه على الشوشو.</p></div>
-<div id="shop"></div><p class="note">الموديلات والأسعار هنا أمثلة، تتبدل بالسلعة الحقيقية.</p></div></section>
+<div id="shop"></div><p class="note">الموديلات والألوان والأسعار هنا أمثلة، تتبدل بالسلعة الحقيقية.</p></div></section>
 
 <section class="band wear"><div class="in"><h2>ثلاث تسريحات بشوشو واحد</h2><div class="three" id="wear"></div></div></section>
 
@@ -134,19 +132,23 @@ nav{display:none}.hero .in{grid-template-columns:minmax(0,1fr);gap:0}.hero .in>d
 /* ===== بدلي هنا / à modifier ===== */
 // رقم واتساب بالصيغة الدولية بلا + ، مثال: 213 ومن بعد الرقم بلا الصفر الأول
 const WHATSAPP = '213773824066';
-const COLORS = {fuchsia:['فوشي','#ff2f8e'],rose:['وردي','#ff8fc0'],baby:['وردي فاتح','#ffc2dc'],berry:['توتي','#b3005c'],white:['أبيض','#fff3f8'],lilac:['ليلا','#c79bf2']};
+// كل لون: الاسم، اللون، لون الظل
+const COLORS = {red:['أحمر','#e8232f','#6b0010'],yellow:['أصفر','#ffd02e','#b35c00'],orange:['برتقالي','#ff8428','#9c3000'],green:['أخضر','#1f9d5b','#00452a'],mint:['نعناعي','#9be8cd','#23806a'],blue:['أزرق','#2b62e3','#0a1f73'],sky:['سماوي','#8fd3ff','#2a72b0'],lilac:['ليلا','#b993f5','#5a2fa8'],black:['أسود','#35323a','#000000'],white:['أبيض','#ffffff','#8d86a3'],beige:['بيج','#ecd2ac','#8f6234'],brown:['قهوي','#8a5234','#381707'],fuchsia:['فوشي','#ff2f8e','#8f0045']};
 const ITEMS = [
- {id:'satin',name:'ساتان',text:'يلمع ورطب على الشعر.',price:150,cols:['fuchsia','rose','lilac']},
- {id:'velvet',name:'قطيفة',text:'ثقيلة ومنفوخة، تشد مليح.',price:180,cols:['berry','fuchsia','rose'],matte:1},
- {id:'bow',name:'بالفيونكة',text:'فيونكة كبيرة بزوج ذيول.',price:250,cols:['rose','fuchsia','white'],bow:1},
- {id:'dots',name:'منقّط',text:'نقاط بيضاء على قماش قطني.',price:170,cols:['fuchsia','berry','lilac'],pat:'dots'},
- {id:'vichy',name:'فيشي',text:'مربعات صغار، قطن خفيف.',price:170,cols:['fuchsia','berry','lilac'],pat:'vichy'},
- {id:'pearl',name:'باللؤلؤ',text:'حبات لؤلؤ مخيطة على الدورة.',price:280,cols:['baby','fuchsia','white'],pearl:1},
- {id:'leo',name:'نمري وردي',text:'نقشة نمر على ساتان.',price:200,cols:['rose','fuchsia','baby'],pat:'leo'},
- {id:'pack',name:'باك 3 حبات',text:'ثلاث حبات ساتان بنفس اللون.',price:400,cols:['fuchsia','rose','lilac'],pack:1}];
+ {id:'satin',name:'ساتان',text:'يلمع ورطب على الشعر.',price:150,cols:['red','black','beige','blue']},
+ {id:'velvet',name:'قطيفة',text:'ثقيلة ومنفوخة، تشد مليح.',price:180,cols:['green','brown','black','red'],matte:1},
+ {id:'bow',name:'بالفيونكة',text:'فيونكة كبيرة بزوج ذيول.',price:250,cols:['yellow','white','lilac','black'],bow:1},
+ {id:'dots',name:'منقّط',text:'نقاط بيضاء على قماش قطني.',price:170,cols:['blue','red','black','fuchsia'],pat:'dots'},
+ {id:'vichy',name:'فيشي',text:'مربعات صغار، قطن خفيف.',price:170,cols:['red','sky','green','lilac'],pat:'vichy'},
+ {id:'pearl',name:'باللؤلؤ',text:'حبات لؤلؤ مخيطة على الدورة.',price:280,cols:['white','mint','black','beige'],pearl:1},
+ {id:'leo',name:'نمري',text:'نقشة نمر على ساتان.',price:200,cols:['beige','orange','white','fuchsia'],pat:'leo'},
+ {id:'pack',name:'باك 3 حبات',text:'ثلاث حبات ساتان بنفس اللون.',price:400,cols:['lilac','mint','orange','black'],pack:1}];
 /* ================================= */
 const WILAYAS='أدرار,الشلف,الأغواط,أم البواقي,باتنة,بجاية,بسكرة,بشار,البليدة,البويرة,تمنراست,تبسة,تلمسان,تيارت,تيزي وزو,الجزائر,الجلفة,جيجل,سطيف,سعيدة,سكيكدة,سيدي بلعباس,عنابة,قالمة,قسنطينة,المدية,مستغانم,المسيلة,معسكر,ورقلة,وهران,البيض,إليزي,برج بوعريريج,بومرداس,الطارف,تندوف,تيسمسيلت,الوادي,خنشلة,سوق أهراس,تيبازة,ميلة,عين الدفلى,النعامة,عين تموشنت,غرداية,غليزان,تيميمون,برج باجي مختار,أولاد جلال,بني عباس,عين صالح,عين قزام,تقرت,جانت,المغير,المنيعة'.split(',');
 const $=i=>document.getElementById(i), da=n=>n.toLocaleString('fr-DZ').replace(/\s/g,' ')+' دج';
+
+const st=k=>`--c:${COLORS[k][1]};--d:${COLORS[k][2]};--f:url(#f-${k});--t:url(#t-${k})`;
+$('defs').insertAdjacentHTML('beforeend',Object.entries(COLORS).map(([k,[,,d]])=>`<linearGradient id="f-${k}"><stop offset="0" stop-color="${d}" stop-opacity=".5"/><stop offset=".28" stop-color="${d}" stop-opacity="0"/><stop offset=".44" stop-color="#fff" stop-opacity="${k==='black'?.28:.5}"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="${d}" stop-opacity=".55"/></linearGradient><linearGradient id="t-${k}" x2="0" y2="1"><stop offset="0" stop-color="${d}" stop-opacity=".22"/><stop offset=".3" stop-color="#fff" stop-opacity=".12"/><stop offset=".6" stop-color="${d}" stop-opacity=".04"/><stop offset="1" stop-color="${d}" stop-opacity=".65"/></linearGradient>`).join(''));
 
 // شوشو مرسوم: طيات قماش حول دائرة
 function ring(o={},c){
@@ -155,18 +157,18 @@ function ring(o={},c){
   const a=i*360/n+Math.sin(i*5.1)*3, R=98+Math.sin(i*2.7)*5, r=40+Math.sin(i*3.9)*3, w=23+Math.sin(i*1.9)*3;
   const d=`M-9 ${-r}C${-w*.8} ${-r-12} ${-w} ${-R+20} ${-w*.8} ${-R+6}Q${-w*.3} ${-R-8} 0 ${-R-2}Q${w*.5} ${-R-7} ${w*.8} ${-R+6}C${w} ${-R+20} ${w*.8} ${-r-12} 9 ${-r}Q0 ${-r+7} -9 ${-r}Z`;
   const dark=.24*(1-Math.cos((a+40)*Math.PI/180))/2;
-  s+=`<g transform="rotate(${a.toFixed(1)})"><path d="${d}" fill="var(--c)"/>${o.pat?`<path d="${d}" fill="url(#${o.pat})"/>`:''}<path d="${d}" fill="url(#fold)" opacity="${o.matte?.6:1}"/><path d="${d}" fill="url(#tube)"/><path d="${d}" fill="#a8004f" opacity="${dark.toFixed(2)}"/></g>`}
+  s+=`<g transform="rotate(${a.toFixed(1)})"><path d="${d}" fill="var(--c)"/>${o.pat?`<path d="${d}" fill="url(#${o.pat})"/>`:''}<path d="${d}" fill="var(--f)" opacity="${o.matte?.6:1}"/><path d="${d}" fill="var(--t)"/><path d="${d}" fill="var(--d)" opacity="${dark.toFixed(2)}"/></g>`}
  if(o.pearl)for(let i=0;i<12;i++){const a=i*Math.PI/6;s+=`<circle cx="${(72*Math.cos(a)).toFixed(1)}" cy="${(72*Math.sin(a)).toFixed(1)}" r="8.5" fill="url(#pearl)"/>`}
- if(o.bow){const f=(d,t='')=>`<g transform="${t}"><path d="${d}" fill="var(--c)"/><path d="${d}" fill="url(#fold)" opacity=".75"/></g>`;
+ if(o.bow){const f=(d,t='')=>`<g transform="${t}"><path d="${d}" fill="var(--c)"/><path d="${d}" fill="var(--f)" opacity=".75"/></g>`;
   const tail='M-4 0C-14 24-34 40-38 66L-22 58-10 70C-8 44 4 24 6 4Z', loop='M0 0C-16-34-62-44-68-26-74-8-72 18-62 24-46 32-14 16 0 0Z';
-  s+=`<g transform="translate(0 58) scale(.95)">${f(tail)}${f(tail,'scale(-1 1)')}${f(loop)}${f(loop,'scale(-1 1)')}<path d="M-12-14Q0-20 12-14 16 0 12 14 0 20-12 14-16 0-12-14Z" fill="var(--c)"/><path d="M-12-14Q0-20 12-14 16 0 12 14 0 20-12 14-16 0-12-14Z" fill="url(#fold)"/></g>`}
- return `<g${c?` style="--c:${c}"`:''}><circle cx="7" cy="13" r="70" fill="none" stroke="#4b0028" stroke-opacity=".17" stroke-width="58"/>${s}</g>`}
+  s+=`<g transform="translate(0 58) scale(.95)">${f(tail)}${f(tail,'scale(-1 1)')}${f(loop)}${f(loop,'scale(-1 1)')}<path d="M-12-14Q0-20 12-14 16 0 12 14 0 20-12 14-16 0-12-14Z" fill="var(--c)"/><path d="M-12-14Q0-20 12-14 16 0 12 14 0 20-12 14-16 0-12-14Z" fill="var(--f)"/></g>`}
+ return `<g${c?` style="${st(c)}"`:''}><circle cx="7" cy="13" r="70" fill="none" stroke="#4b0028" stroke-opacity=".17" stroke-width="58"/>${s}</g>`}
 const at=(x,y,k,o,c,r=0)=>`<g transform="translate(${x} ${y}) rotate(${r}) scale(${k})">${ring(o,c)}</g>`;
 const pic=p=>`<svg viewBox="-116 -114 236 246" aria-hidden="true">${p.pack?at(-42,-46,.6,p)+at(48,-18,.6,p,'',40)+at(-18,58,.6,p,'',90):ring(p)}</svg>`;
 
 $('art').innerHTML='<circle cx="330" cy="300" r="270" fill="#ff93c5"/>'
- +at(520,120,.95,{pat:'vichy'},'#d6006c',10)+at(120,130,.85,{pearl:1},'#ffc2dc')+at(110,450,1,{pat:'dots'},'#b3005c',20)
- +at(545,455,1.05,{matte:1},'#ffb3d4',30)+at(325,285,2,{bow:1},'#ff2f8e');
+ +at(520,120,.95,{pat:'vichy'},'red',10)+at(120,130,.85,{pearl:1},'white')+at(110,450,1,{pat:'dots'},'blue',20)
+ +at(545,455,1.05,{matte:1},'green',30)+at(325,285,2,{bow:1},'yellow');
 
 // التسريحات
 const hair='#5b2433',lit='#8a4256';
@@ -175,14 +177,14 @@ const body=`<path d="M30 330C34 262 84 244 124 238L176 238C216 244 266 262 270 3
 const skull=`<path d="M82 142C78 82 108 56 150 56S222 82 218 142C216 186 188 206 150 206S84 186 82 142Z" fill="${hair}"/>`;
 const sq=(x,y,kx,ky,o,c)=>`<g transform="translate(${x} ${y}) scale(${kx} ${ky})">${ring(o,c)}</g>`;
 const looks=[
- ['ذيل حصان','اجمعي شعرك الفوق ولفي الشوشو زوج مرات.',body+skull+strands('M94 150Q100 116 134 102M206 150Q200 116 166 102M112 184Q116 140 140 114M188 184Q184 140 160 114')+`<path d="M130 100C96 140 108 210 122 250 130 276 144 292 154 304 166 284 192 252 194 206 196 160 184 124 170 100Z" fill="${hair}"/>`+strands('M140 122C122 170 134 226 150 276M156 122C158 170 160 220 160 262M168 126C180 166 180 206 174 236')+sq(150,104,.42,.3,{},'#ff2f8e')],
- ['كعكة','لفي الشعر على روحو، والشوشو يدور بالكعكة.',body+skull+strands('M94 150Q102 104 136 88M206 150Q198 104 164 88M116 188Q118 130 142 96M184 188Q182 130 158 96')+sq(150,66,.6,.54,{pat:'vichy'},'#d6006c')+`<circle cx="150" cy="58" r="33" fill="${hair}"/>`+strands('M128 60C130 38 164 34 170 54 174 72 142 80 142 62 142 54 156 52 158 60')],
- ['ضفيرة','اضفري حتى لتحت وسكريها بالشوشو.',body+skull+strands('M150 60V140M98 160Q124 164 140 190M202 160Q176 164 160 190M102 116Q128 130 142 168M198 116Q172 130 158 168')+`<path d="M134 276Q128 306 150 322 172 306 166 276Z" fill="${hair}"/>`+[0,1,2,3].map(i=>`<g transform="translate(150 ${190+i*25}) scale(${1-i*.07})"><path d="M0 28C-34 20-34-8-16-14-4-16 0 0 0 28ZM0 28C34 20 34-8 16-14 4-16 0 0 0 28Z" fill="${hair}" stroke="${lit}" stroke-width="3"/></g>`).join('')+sq(150,284,.34,.24,{matte:1},'#ffc2dc')]];
+ ['ذيل حصان','اجمعي شعرك الفوق ولفي الشوشو زوج مرات.',body+skull+strands('M94 150Q100 116 134 102M206 150Q200 116 166 102M112 184Q116 140 140 114M188 184Q184 140 160 114')+`<path d="M130 100C96 140 108 210 122 250 130 276 144 292 154 304 166 284 192 252 194 206 196 160 184 124 170 100Z" fill="${hair}"/>`+strands('M140 122C122 170 134 226 150 276M156 122C158 170 160 220 160 262M168 126C180 166 180 206 174 236')+sq(150,104,.42,.3,{},'yellow')],
+ ['كعكة','لفي الشعر على روحو، والشوشو يدور بالكعكة.',body+skull+strands('M94 150Q102 104 136 88M206 150Q198 104 164 88M116 188Q118 130 142 96M184 188Q182 130 158 96')+sq(150,66,.6,.54,{pat:'vichy'},'sky')+`<circle cx="150" cy="58" r="33" fill="${hair}"/>`+strands('M128 60C130 38 164 34 170 54 174 72 142 80 142 62 142 54 156 52 158 60')],
+ ['ضفيرة','اضفري حتى لتحت وسكريها بالشوشو.',body+skull+strands('M150 60V140M98 160Q124 164 140 190M202 160Q176 164 160 190M102 116Q128 130 142 168M198 116Q172 130 158 168')+`<path d="M134 276Q128 306 150 322 172 306 166 276Z" fill="${hair}"/>`+[0,1,2,3].map(i=>`<g transform="translate(150 ${190+i*25}) scale(${1-i*.07})"><path d="M0 28C-34 20-34-8-16-14-4-16 0 0 0 28ZM0 28C34 20 34-8 16-14 4-16 0 0 0 28Z" fill="${hair}" stroke="${lit}" stroke-width="3"/></g>`).join('')+sq(150,284,.34,.24,{matte:1},'mint')]];
 $('wear').innerHTML=looks.map(([t,p,s])=>`<div><svg viewBox="20 6 260 324" aria-hidden="true">${s}</svg><div><h3>${t}</h3><p>${p}</p></div></div>`).join('');
 
 // المحل
 const pick={};ITEMS.forEach(p=>pick[p.id]=p.cols[0]);
-$('shop').innerHTML=ITEMS.map(p=>`<article class="item" data-id="${p.id}" style="--c:${COLORS[p.cols[0]][1]}"><div class="pic">${pic(p)}</div><h3>${p.name}</h3><p>${p.text}</p><div class="sw" role="group" aria-label="اللون">${p.cols.map((c,i)=>`<button data-c="${c}" aria-pressed="${!i}" aria-label="${COLORS[c][0]}" title="${COLORS[c][0]}"><i style="--c:${COLORS[c][1]}"></i></button>`).join('')}</div><div class="buy"><span class="price">${da(p.price)}</span><button data-add>زيدي للسلة</button></div></article>`).join('');
+$('shop').innerHTML=ITEMS.map(p=>`<article class="item" data-id="${p.id}" style="${st(p.cols[0])}"><div class="pic">${pic(p)}</div><h3>${p.name}</h3><p>${p.text}</p><div class="sw" role="group" aria-label="اللون">${p.cols.map((c,i)=>`<button data-c="${c}" aria-pressed="${!i}" aria-label="${COLORS[c][0]}" title="${COLORS[c][0]}"><i style="--c:${COLORS[c][1]}"></i></button>`).join('')}</div><div class="buy"><span class="price">${da(p.price)}</span><button data-add>زيدي للسلة</button></div></article>`).join('');
 $('wilaya').insertAdjacentHTML('beforeend',WILAYAS.map((w,i)=>`<option>${String(i+1).padStart(2,'0')} ${w}</option>`).join(''));
 
 let cart={};
@@ -191,7 +193,7 @@ const lines=()=>Object.entries(cart).map(([k,q])=>{const [i,c]=k.split('|'),p=IT
 const total=()=>lines().reduce((s,l)=>s+l.sum,0);
 function draw(){
  const L=lines();$('n').textContent=L.reduce((s,l)=>s+l.q,0);
- $('rows').innerHTML=L.map(l=>`<div class="row" style="--c:${COLORS[l.c][1]}">${pic(l.p)}<div><b>${l.p.name}</b><small>${COLORS[l.c][0]}، ${da(l.sum)}</small></div><div class="q"><button class="line" data-k="${l.k}" data-d="-1" aria-label="نقصي ${l.p.name}">−</button><span>${l.q}</span><button class="line" data-k="${l.k}" data-d="1" aria-label="زيدي ${l.p.name}">+</button></div></div>`).join('');
+ $('rows').innerHTML=L.map(l=>`<div class="row" style="${st(l.c)}">${pic(l.p)}<div><b>${l.p.name}</b><small>${COLORS[l.c][0]}، ${da(l.sum)}</small></div><div class="q"><button class="line" data-k="${l.k}" data-d="-1" aria-label="نقصي ${l.p.name}">−</button><span>${l.q}</span><button class="line" data-k="${l.k}" data-d="1" aria-label="زيدي ${l.p.name}">+</button></div></div>`).join('');
  $('empty').hidden=!!L.length;$('check').hidden=!L.length;$('total').textContent=da(total());
  try{localStorage.setItem('shosho-cart',JSON.stringify(cart))}catch{}}
 const step=(k,d)=>{cart[k]=Math.min(99,(cart[k]||0)+d);if(cart[k]<1)delete cart[k];draw()};
@@ -200,7 +202,7 @@ const view=d=>{$('done').hidden=!d;$('fill').hidden=d;$('cart').scrollTop=0};
 
 $('shop').addEventListener('click',e=>{
  const b=e.target.closest('button');if(!b)return;const it=b.closest('.item'),id=it.dataset.id;
- if(b.dataset.c){pick[id]=b.dataset.c;it.style.setProperty('--c',COLORS[b.dataset.c][1]);it.querySelectorAll('[data-c]').forEach(x=>x.setAttribute('aria-pressed',x===b))}
+ if(b.dataset.c){pick[id]=b.dataset.c;it.style.cssText=st(b.dataset.c);it.querySelectorAll('[data-c]').forEach(x=>x.setAttribute('aria-pressed',x===b))}
  else{step(id+'|'+pick[id],1);toast('تزاد للسلة')}});
 $('rows').addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(!b)return;const{k,d}=b.dataset;step(k,+d);($('rows').querySelector(`[data-k="${k}"][data-d="${d}"]`)||$('close')).focus()});
 $('open').onclick=()=>{view(false);$('cart').showModal()};
