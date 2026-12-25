@@ -1,5 +1,5 @@
 """يولّد أصوات الشخصيات والموسيقى والمؤثرات وملف التوقيت.
-python voice.py <model.onnx> <outdir>"""
+python voice.py <model.onnx> <outdir> [episode01.json]"""
 import sys, json, wave, subprocess, os
 import numpy as np
 from piper import PiperVoice, SynthesisConfig
@@ -10,7 +10,7 @@ FF, SR, FPS = get_ffmpeg_exe(), 44100, 24
 # الشخصية: (طبقة الصوت، بطء الإلقاء)
 CAST = {'n': (1.0, 1.12), 'b': (1.38, 1.12), 's': (1.6, 1.15), 'o': (0.84, 1.1)}
 # (مشهد، شخصية، نص مشكول للنطق، نص الترجمة، صمت بعد الجملة)
-L = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'episode01.json')))
+L = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), sys.argv[3] if len(sys.argv) > 3 else 'episode01.json')))
 voice = PiperVoice.load(model)
 
 def say(i, who, text):
@@ -66,7 +66,9 @@ while k*beat < t:
     if m and (k//32) % 2 == 0 or (m and k % 2 == 0): add(mus, k*beat, note(midi(m), 1.8), .10)
     k += 1
 mus = mus[:N]
-env = np.convolve(np.abs(vo), np.ones(SR//2)/(SR//2), 'same')
+h = SR//4                                   # متوسط متحرك لنصف ثانية
+cs = np.concatenate([np.zeros(h+1), np.cumsum(np.abs(vo)), np.full(h, np.abs(vo).sum())])
+env = (cs[2*h:2*h+N] - cs[:N])/(2*h)
 mus *= np.clip(1 - env*7, .38, 1)          # خفض الموسيقى أثناء الكلام
 f = np.ones(N); f[-int(2.5*SR):] = np.linspace(1, 0, int(2.5*SR)); mus *= f
 
@@ -79,12 +81,17 @@ def twinkle(s):
     for j, m in enumerate([84,88,91,96]): add(sfx, s+j*.09, note(midi(m), 1), .12)
 def thud(s):
     n = np.arange(int(.3*SR))/SR; add(sfx, s, np.sin(2*np.pi*(90-90*n)*n)*np.exp(-14*n), .5)
-twinkle(T['title']['t0']+.5); twinkle(T['title']['t0']+1.6)
-add(sfx, T['fall']['t0']+.3, slide(1900, 320, 1.5), .13); thud(T['fall']['t0']+1.8); twinkle(T['fall']['t0']+1.95)
-for j in range(4):
-    add(sfx, T['try']['t0']+.5+j*1.1, slide(220, 640, .38), .16); thud(T['try']['t0']+1.3+j*1.1)
-add(sfx, T['lift']['t1']-2.2, slide(320, 1900, 1.8), .10); twinkle(T['lift']['t1']-.6)
-twinkle(T['sky']['t0']+.3); twinkle(T['bye']['t0']+.3)
+if 'title' in T: twinkle(T['title']['t0']+.5); twinkle(T['title']['t0']+1.6)
+if 'fall' in T:
+    add(sfx, T['fall']['t0']+.3, slide(1900, 320, 1.5), .13); thud(T['fall']['t0']+1.8); twinkle(T['fall']['t0']+1.95)
+if 'try' in T:
+    for j in range(4):
+        add(sfx, T['try']['t0']+.5+j*1.1, slide(220, 640, .38), .16); thud(T['try']['t0']+1.3+j*1.1)
+if 'lift' in T: add(sfx, T['lift']['t1']-2.2, slide(320, 1900, 1.8), .10); twinkle(T['lift']['t1']-.6)
+if 'five' in T:
+    for l in lines[1:6]: twinkle(l['t0'])
+for k in ('sky', 'bye'):
+    if k in T: twinkle(T[k]['t0']+.3)
 
 mix = vo + mus*1.1 + sfx
 mix = np.tanh(mix*1.15); mix *= .89/np.abs(mix).max()
@@ -93,7 +100,7 @@ with wave.open(f'{out}/mix.wav', 'wb') as w:
 # فتحة الفم لكل إطار
 frames = int(np.ceil(t*FPS)); hop = SR//FPS
 mouth = [round(float(min(1, np.sqrt(np.mean(vo[int(i/FPS*SR):int(i/FPS*SR)+hop]**2))*5.5)), 2) for i in range(frames)]
-json.dump(dict(fps=FPS, frames=frames, scenes=scenes, lines=lines, mouth=mouth), open(f'{out}/timing.json', 'w'), ensure_ascii=False)
+json.dump(dict(vertical=L.get('vertical', False), hook=L.get('hook', ''), fps=FPS, frames=frames, scenes=scenes, lines=lines, mouth=mouth), open(f'{out}/timing.json', 'w'), ensure_ascii=False)
 def ts(x): return f'{int(x//3600):02}:{int(x//60)%60:02}:{int(x)%60:02},{int(x*1000)%1000:03}'
 open(f'{out}/subs.srt', 'w').write('\n'.join(f"{i+1}\n{ts(l['t0'])} --> {ts(l['t1']+.2)}\n{l['sub']}\n" for i, l in enumerate(lines)))
 print('duration', t); [print(s) for s in scenes]

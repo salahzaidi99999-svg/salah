@@ -113,33 +113,35 @@ function tree(x, y, s, tint, i) {
   at(x, y, s, 0, () => { g.fillStyle = tint[1]; g.beginPath(); g.moveTo(-34, 0); g.quadraticCurveTo(-14, -120, -22, -300); g.lineTo(22, -300); g.quadraticCurveTo(14, -120, 40, 0); g.fill();
     const sw = S(T * .8 + i) * 6; for (const [a, b, r] of [[-90, -330, 105], [90, -330, 105], [0, -420, 135], [0, -310, 110]]) el(a + sw, b, r, r * .9, tint[0]); el(-36 + sw, -460, 58, 40, tint[2]); });
 }
-let T = 0;
+let T = 0, V = null; // V: إطار العرض العمودي {cx, w, moon} أو null للأفقي
 function sky(t, W = 1920, H = 1080, n = 120) {
-  const q = g.createLinearGradient(0, 0, 0, H); q.addColorStop(0, '#1d1b57'); q.addColorStop(.5, '#4a3b94'); q.addColorStop(.85, '#c46aa0'); q.addColorStop(1, '#ff9d86'); g.fillStyle = q; g.fillRect(-300, -300, W + 600, H + 600);
+  const q = g.createLinearGradient(0, 0, 0, H); q.addColorStop(0, '#1d1b57'); q.addColorStop(.5, '#4a3b94'); q.addColorStop(.85, '#c46aa0'); q.addColorStop(1, '#ff9d86'); g.fillStyle = q; g.fillRect(-300, -1800, W + 600, H + 3000);
+  if (V) for (let i = 0; i < 160; i++) { g.globalAlpha = .45 + .5 * S(t * (1 + rnd(i) * 2) + i) ** 2; const q = 1.5 + rnd(i + 70) * 3; el(rnd(i + 1200) * W, -1100 * rnd(i + 1500), q, q, '#fffbe0'); }
   for (let i = 0; i < n; i++) { const x = rnd(i) * W * 1.1 - W * .05, y = rnd(i + 500) * H * .62, r = 1.5 + rnd(i + 900) * 3; g.globalAlpha = .45 + .5 * S(t * (1 + rnd(i) * 2) + i) ** 2; el(x, y, r, r, '#fffbe0'); } g.globalAlpha = 1;
 }
 function cloud(x, y, s, a = .22) { g.globalAlpha = a; for (const [p, q, r] of [[0, 0, 60], [70, 10, 48], [-70, 12, 46], [30, -34, 48], [-28, -26, 42]]) el(x + p * s, y + q * s, r * s * 1.2, r * s * .8, '#fff'); g.globalAlpha = 1; }
 function moon(x, y, s = 1) { glow(x, y, 330 * s, '#fff2c0', .5); el(x, y, 95 * s, 95 * s, '#fff3cf'); el(x - 30 * s, y - 20 * s, 18 * s, 16 * s, '#f1dfae'); el(x + 34 * s, y + 24 * s, 24 * s, 20 * s, '#f1dfae'); el(x + 20 * s, y - 44 * s, 10 * s, 9 * s, '#f1dfae'); }
 function forest(t, px = 0) {
-  T = t; sky(t); moon(1560 + px * .1, 210); cloud((t * 9 + 300) % 2300 - 200, 190, 1.5); cloud((t * 6 + 1400) % 2300 - 200, 330, 1.1, .16);
+  T = t; sky(t); V ? moon(V.cx + V.w * V.moon, -110) : moon(1560 + px * .1, 210); cloud((t * 9 + 300) % 2300 - 200, 190, 1.5); cloud((t * 6 + 1400) % 2300 - 200, 330, 1.1, .16);
   g.fillStyle = '#5b4a9c'; g.beginPath(); g.moveTo(-300, 1100); g.lineTo(-300, 720); g.bezierCurveTo(200, 560, 500, 760, 900, 660); g.bezierCurveTo(1300, 560, 1600, 740, 2220, 620); g.lineTo(2220, 1100); g.fill();
   for (let i = 0; i < 9; i++) tree(-60 + i * 260 + px * .3, 800 + rnd(i) * 30, .62 + rnd(i + 3) * .2, ['#4b5aa6', '#3b3a7c', '#5b6cba'], i);
-  g.fillStyle = '#2f7d6d'; g.beginPath(); g.moveTo(-300, 1400); g.lineTo(-300, 830); g.bezierCurveTo(300, 760, 700, 860, 1100, 800); g.bezierCurveTo(1500, 750, 1800, 850, 2220, 790); g.lineTo(2220, 1400); g.fill();
+  g.fillStyle = '#2f7d6d'; g.beginPath(); g.moveTo(-300, 2600); g.lineTo(-300, 830); g.bezierCurveTo(300, 760, 700, 860, 1100, 800); g.bezierCurveTo(1500, 750, 1800, 850, 2220, 790); g.lineTo(2220, 2600); g.fill();
   tree(130 + px * .6, 900, 1.35, ['#2c8a6c', '#4d3350', '#3da37f'], 3); tree(1830 + px * .6, 890, 1.2, ['#2c8a6c', '#4d3350', '#3da37f'], 5);
-  const q = g.createLinearGradient(0, 850, 0, 1080); q.addColorStop(0, '#4fae6f'); q.addColorStop(1, '#2d8361'); g.fillStyle = q; g.beginPath(); g.moveTo(-300, 1400); g.lineTo(-300, 900); g.quadraticCurveTo(960, 830, 2220, 900); g.lineTo(2220, 1400); g.fill();
+  const q = g.createLinearGradient(0, 850, 0, 1080); q.addColorStop(0, '#4fae6f'); q.addColorStop(1, '#2d8361'); g.fillStyle = q; g.beginPath(); g.moveTo(-300, 2600); g.lineTo(-300, 900); g.quadraticCurveTo(960, 830, 2220, 900); g.lineTo(2220, 2600); g.fill();
   for (let i = 0; i < 46; i++) { const x = rnd(i + 50) * 2100 - 90, y = 900 + rnd(i + 77) * 170, w = S(t * 1.6 + i) * 5; g.beginPath(); g.moveTo(x - 9, y); g.quadraticCurveTo(x - 8, y - 18, x - 14 + w, y - 30); g.moveTo(x, y); g.lineTo(x + w, y - 38); g.moveTo(x + 9, y); g.quadraticCurveTo(x + 8, y - 18, x + 15 + w, y - 28); stroke(5, '#6cca83'); }
   for (let i = 0; i < 9; i++) { const x = rnd(i + 21) * 1900, y = 930 + rnd(i + 31) * 130, c = ['#ffd45c', '#ff8fb0', '#fff'][i % 3]; for (let k = 0; k < 5; k++) el(x + Math.cos(k * 1.257) * 11, y + S(k * 1.257) * 11, 8, 8, c); el(x, y, 6, 6, '#ff9d3c'); }
+  if (V) for (let i = 0; i < 60; i++) { const x = rnd(i + 250) * 2100 - 90, y = 1090 + rnd(i + 277) * 600; if (i % 3) { g.beginPath(); g.moveTo(x - 9, y); g.lineTo(x - 14, y - 30); g.moveTo(x, y); g.lineTo(x, y - 40); g.moveTo(x + 9, y); g.lineTo(x + 15, y - 28); stroke(5, '#58b57a'); } else { for (let k = 0; k < 5; k++) el(x + Math.cos(k * 1.257) * 13, y + S(k * 1.257) * 13, 9, 9, ['#ffd45c', '#ff8fb0', '#fff'][i % 9 / 3]); el(x, y, 7, 7, '#ff9d3c'); } }
   for (let i = 0; i < 14; i++) { const x = rnd(i + 11) * 1900 + S(t * .7 + i * 2) * 60, y = 560 + rnd(i + 41) * 380 + Math.cos(t * .9 + i) * 40; glow(x, y, 26, '#f6ff9a', .5 + .5 * S(t * 2 + i)); }
 }
 function shadow(x, y, w, a = .28) { g.globalAlpha = a; el(x, y, w, w * .17, '#123b33'); g.globalAlpha = 1; }
-function cam(z, x, y, f) { g.save(); g.translate(960, 540); g.scale(z, z); g.translate(-x, -y); f(); g.restore(); }
+function cam(z, x, y, f) { if (V) return f(); g.save(); g.translate(960, 540); g.scale(z, z); g.translate(-x, -y); f(); g.restore(); }
 function text(s, x, y, size, fill, line, lw, wt = 800) { g.font = `${wt} ${size}px B`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.direction = 'rtl'; if (lw) { g.lineWidth = lw; g.lineJoin = 'round'; g.strokeStyle = line; g.strokeText(s, x, y); } g.fillStyle = fill; g.fillText(s, x, y); }
 function title(s, x, y, size) { text(s, x, y + size * .06, size, '#7a2d12', '#7a2d12', size * .2); text(s, x, y, size, '#ffd23f', '#fff', size * .11); text(s, x, y, size, '#ff8a1f', '#fff', 0); g.save(); const q = g.createLinearGradient(0, y - size * .5, 0, y + size * .4); q.addColorStop(0, '#ffd84a'); q.addColorStop(1, '#ff7a1a'); text(s, x, y, size, q); g.restore(); }
 function burst(x, y, k, n = 12, R = 220) { if (k <= 0 || k >= 1) return; for (let i = 0; i < n; i++) { const a = i / n * 2 * PI; at(x + Math.cos(a) * R * ez(k), y + S(a) * R * ez(k), (1 - k) * .22, k * 4, () => { starPath(90); g.fillStyle = i % 2 ? '#fff3a6' : '#ffc53d'; g.fill(); }); } }
 // ————— المشاهد —————
 const GY = 960;
 const SC = {
-  title(t, d, m) { forest(t); g.fillStyle = 'rgba(25,20,80,.25)'; g.fillRect(-300, -300, 2600, 1800);
+  title(t, d, m) { forest(t); g.fillStyle = 'rgba(25,20,80,.25)'; g.fillRect(-300, -1800, 2600, 4400);
     const k = back((t - .3) / .7); at(960, 390, Math.max(.001, k), S(t * 1.3) * .015, () => { title('حكايات بندق', 0, 0, 260); });
     const j = back((t - .8) / .6); at(960, 1000 + 500 * (1 - j), 1.25, 0, () => bunduq(t, { m: m.b, arm: .5 + .5 * S(t * 7), arm2: .1 })); at(1480, 640 + S(t * 2) * 14, Math.max(.001, back((t - 1.2) / .6)), 0, () => nejma(t)); burst(960, 390, (t - .5) / 1.1, 16, 640); },
   count(t, d, m, L) { const z = lerp(1.0, 1.28, ez(t / d)); const say = L.find(l => l.who == 'b'); const k = say ? (t - say.t0) : -1;
@@ -167,17 +169,32 @@ const SC = {
   sky(t, d, m, L) { const w = ez((t - L[1].t0 + .5) / 1.6), y0 = lerp(0, 1, w); g.save(); g.translate(0, 0); cam(1, 960, 540, () => { forest(t);
       const f = (x, s, fn, i) => { shadow(x, GY, 100 * s); at(x, GY - Math.abs(S(t * 3 + i)) * 16 * w, s, 0, fn); }; f(430, .95, () => turtle(t, { look: [.3, -.9] }), 0); f(790, .9, () => bunduq(t, { m: m.b, look: [.3, -.9], arm: .2, arm2: .7 + .2 * S(t * 7) }), 1); f(1110, .95, () => rabbit(t, { look: [.1, -.9], arm: .8 }), 2); at(1400, 700 + S(t * 4) * 14, .85, 0, () => bird(t, { look: [-.4, -.8] })); f(1620, .8, () => owl(t, { look: [-.5, -.8] }), 3);
       const z = 1.15; at(960, 270 + S(t * 1.6) * 12, z * back((t + .3) / .8), 0, () => { glow(0, 0, 420, '#ffe98a', .5); nejma(t, { m: m.s, look: [0, .6] }); }); for (let i = 0; i < 10; i++) { const q = (t * .25 + i / 10) % 1; g.globalAlpha = S(q * PI); at(960 + S(i * 5) * 420, 330 + q * 420, .09, t + i, () => { starPath(90); g.fillStyle = '#fff3a6'; g.fill(); }); } g.globalAlpha = 1; }); g.restore(); },
-  bye(t, d, m) { forest(t); g.fillStyle = 'rgba(25,20,80,.2)'; g.fillRect(-300, -300, 2600, 1800); at(960, 230, Math.max(.001, back(t / .7)), 0, () => title('إلى اللقاء!', 0, 0, 200)); shadow(960, 1000, 150); at(960, 1000, 1.35, 0, () => bunduq(t, { m: m.b, arm: .1, arm2: .75 + .25 * S(t * 9) })); at(480, 720 + S(t * 2) * 16, 1.1, 0, () => nejma(t, { look: [.4, 0] })); at(1470, 690 + S(t * 3) * 16, 1.1, 0, () => bird(t)); },
+  bye(t, d, m) { forest(t); g.fillStyle = 'rgba(25,20,80,.2)'; g.fillRect(-300, -1800, 2600, 4400); at(960, 230, Math.max(.001, back(t / .7)), 0, () => title('إلى اللقاء!', 0, 0, 200)); shadow(960, 1000, 150); at(960, 1000, 1.35, 0, () => bunduq(t, { m: m.b, arm: .1, arm2: .75 + .25 * S(t * 9) })); at(480, 720 + S(t * 2) * 16, 1.1, 0, () => nejma(t, { look: [.4, 0] })); at(1470, 690 + S(t * 3) * 16, 1.1, 0, () => bird(t)); },
 };
 window.draw = (t, J, subs = true) => {
+  const VT = !!J.vertical, [CW, CH] = VT ? [1080, 1920] : [1920, 1080]; if (cv.width != CW) { cv.width = CW; cv.height = CH; }
   g = cv.getContext('2d'); g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1;
   const s = J.scenes.find(s => t < s.t1) || J.scenes.at(-1), i = J.scenes.indexOf(s), l = J.lines.find(l => t >= l.t0 && t < l.t1 + .2), v = J.mouth[Math.min(J.mouth.length - 1, Math.round(t * J.fps))] || 0, m = { b: 0, s: 0, o: 0, n: 0 }; if (l) m[l.who] = v;
-  const lt = t - s.t0, d = s.t1 - s.t0; SC[s.id](lt, d, m, J.lines.filter(l => l.scene == i).map(l => ({ ...l, t0: l.t0 - s.t0, t1: l.t1 - s.t0 })));
+  const lt = t - s.t0, d = s.t1 - s.t0; V = VT ? VIEW[s.id] : null; g.save(); if (V) { const k = 1080 / V.w; g.translate(540, 1290); g.scale(k, k); g.translate(-V.cx, -960); } SC[s.id](lt, d, m, J.lines.filter(l => l.scene == i).map(l => ({ ...l, t0: l.t0 - s.t0, t1: l.t1 - s.t0 }))); g.restore();
+  if (VT && t < 3.2 && J.hook) { g.save(); g.globalAlpha = cl((3.2 - t) / .3); wrap(J.hook, 800, 130).forEach((x, i) => at(540, 330 + i * 165, .8 + .2 * back(t / .4 + .3), 0, () => title(x, 0, 0, 130))); g.restore(); }
   // انتقال دائري بين المشاهد
-  const e = Math.min(i ? lt / .4 : 1, i < J.scenes.length - 1 ? (d - lt) / .4 : 1); if (e < 1) { g.beginPath(); g.rect(0, 0, 1920, 1080); g.moveTo(960 + 1150 * ez(e), 560); g.arc(960, 560, 1150 * ez(e), 0, 2 * PI, true); g.fillStyle = '#1d1b57'; g.fill('evenodd'); }
-  if (i == J.scenes.length - 1 && d - lt < .8) { g.globalAlpha = 1 - (d - lt) / .8; g.fillStyle = '#1d1b57'; g.fillRect(0, 0, 1920, 1080); g.globalAlpha = 1; }
-  if (subs && l && s.id != 'title' && s.id != 'bye') text(l.sub, 960, 1022, 50, '#fff', '#2a1a4a', 14);
+  const e = Math.min(i ? lt / .4 : 1, i < J.scenes.length - 1 ? (d - lt) / .4 : 1); if (e < 1) { g.beginPath(); g.rect(0, 0, CW, CH); g.moveTo(CW / 2 + 1150 * ez(e), VT ? 1000 : 560); g.arc(CW / 2, VT ? 1000 : 560, 1150 * ez(e), 0, 2 * PI, true); g.fillStyle = '#1d1b57'; g.fill('evenodd'); }
+  if (i == J.scenes.length - 1 && d - lt < .8) { g.globalAlpha = 1 - (d - lt) / .8; g.fillStyle = '#1d1b57'; g.fillRect(0, 0, CW, CH); g.globalAlpha = 1; }
+  if (VT && l) return caption(l.sub, 540, 1450, 74, 860);
+  if (subs && l && s.id != 'title' && s.id != 'bye') caption(l.sub, 960, 1000, 60, 1650);
 };
+// ————— مشاهد المقاطع العمودية —————
+SC.ask = (t, d, m) => { forest(t); at(960, 60, Math.max(.001, back((t - .2) / .6)), S(t * 2) * .02, () => title('ماذا يفعل بندق؟', 0, 0, 125)); shadow(850, GY, 130); at(850, GY, 1.25, S(t * 2) * .02, () => bunduq(t, { m: m.b, look: [.1, 0], arm: .2, arm2: .5 + .15 * S(t * 4) })); shadow(1270, GY, 80); at(1270, 870, 1.05, 0, () => nejma(t, { mood: -1, look: [-.6, -.1], lit: .7 })); };
+SC.five = (t, d, m, L) => { forest(t); const P = [[640, 250], [810, 60], [1010, -20], [1210, 60], [1340, 250]], all = t > L[6].t0;
+  P.forEach((p, i) => { const k = cl((t - L[i + 1].t0) / .5), on = back(k), y = p[1] + (all ? S(t * 8 + i) * 14 : 0); glow(p[0], y, 170, '#ffe98a', .15 + .6 * k); at(p[0], y, .4 + .42 * (k > 0 ? on : 0) + .02 * S(t * 4 + i), 0, () => { if (k > 0) nejma(t + i, { look: [0, .5] }); else { starPath(100, 64); g.fillStyle = '#8f86c9'; g.fill(); stroke(6, '#6a60a8'); } }); if (k > 0) text('١٢٣٤٥'[i], p[0], y + 150, 110 * Math.max(.01, on), '#fff', '#2a1a4a', 22); burst(p[0], y, (t - L[i + 1].t0) / .7, 10, 170); });
+  const h = L.slice(1, 6).reduce((a, l) => a + (t > l.t0 && t < l.t0 + .45 ? S((t - l.t0) / .45 * PI) * 60 : 0), all ? Math.abs(S(t * 6)) * 40 : 0); shadow(960, GY, 140 - h * .4); at(960, GY - h, 1.35, 0, () => bunduq(t, { m: m.b, look: [0, t < L[1].t0 ? 0 : -.7], arm: all ? .9 : .1, arm2: all ? .9 : t > L[1].t0 - .3 ? .85 : .2 })); };
+const VIEW = { fall: { cx: 890, w: 1060, moon: .3 }, try: { cx: 1030, w: 900, moon: .28 }, ask: { cx: 1000, w: 960, moon: -.3 }, owl: { cx: 1095, w: 1060, moon: -.28 }, lift: { cx: 880, w: 1320, moon: -.3 }, sky: { cx: 1010, w: 1520, moon: .3 }, five: { cx: 990, w: 980, moon: 9 }, bye: { cx: 975, w: 1260, moon: .28 } };
+function wrap(s, max, size) { g.font = `800 ${size}px B`; const n = Math.ceil(g.measureText(s).width / max); if (n < 2) return [s]; const out = [''], tot = g.measureText(s).width / n; for (const w of s.split(' ')) { const c = (out.at(-1) + ' ' + w).trim(); if (out.at(-1) && g.measureText(c).width > Math.max(tot * 1.12, 0) && out.length < n) out.push(w); else out[out.length - 1] = c; } return out; }
+// كتابة الحوار داخل شريط داكن لتبقى واضحة فوق أي خلفية
+function caption(s, x, y, size, max) {
+  const L = wrap(s, max, size), lh = size * 1.35; g.font = `800 ${size}px B`; const w = Math.max(...L.map(a => g.measureText(a).width)) + size * 1.3, h = lh * L.length + size * .45;
+  g.beginPath(); g.roundRect(x - w / 2, y - h / 2, w, h, size * .5); g.fillStyle = 'rgba(28,18,60,.82)'; g.fill(); L.forEach((a, i) => text(a, x, y + (i - (L.length - 1) / 2) * lh + size * .06, size, '#fff'));
+}
 // ————— صور القناة —————
 window.art = {
   logo() { cv.width = cv.height = 800; g = cv.getContext('2d'); g.save(); g.scale(800 / 1080, 800 / 1080); g.translate(-420, 0); T = 2; sky(2, 1920, 1080, 160); glow(960, 560, 620, '#ffe98a', .55); g.restore(); at(385, 890, 2.05, 0, () => bunduq(1, { m: .55, arm: 0, arm2: 0, look: [.2, -.1] })); at(655, 160, .95, .15, () => nejma(1)); },

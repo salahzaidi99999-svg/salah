@@ -12,6 +12,9 @@
 ```bash
 python studio/voice.py ar_JO-kareem-medium.onnx out
 node studio/render.js out/timing.json out/mix.wav episode.mp4
+# مقطع عمودي (Shorts): مرّر ملف قصته
+python studio/voice.py ar_JO-kareem-medium.onnx sh1 short01.json
+node studio/render.js sh1/timing.json sh1/mix.wav short-01.mp4
 node studio/render.js --art channel
 ```
 الخط: Baloo Bhaijaan 2 (رخصة OFL، في `studio/fonts/LICENSE`). الموسيقى والمؤثرات مولّدة برمجيًا في `voice.py`.
