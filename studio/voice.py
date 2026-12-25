@@ -8,7 +8,7 @@ model, out = sys.argv[1], sys.argv[2]
 os.makedirs(out, exist_ok=True)
 FF, SR, FPS = get_ffmpeg_exe(), 44100, 24
 # الشخصية: (طبقة الصوت، بطء الإلقاء)
-CAST = {'n': (1.0, 1.12), 'b': (1.38, 1.12), 's': (1.6, 1.15), 'o': (0.84, 1.1)}
+CAST = {'n': (1.0, 1.12), 'b': (1.38, 1.12), 's': (1.6, 1.15), 'o': (0.84, 1.1), 't': (1.18, 1.15), 'r': (1.5, 1.15)}
 # (مشهد، شخصية، نص مشكول للنطق، نص الترجمة، صمت بعد الجملة)
 L = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), sys.argv[3] if len(sys.argv) > 3 else 'episode01.json')))
 voice = PiperVoice.load(model)
@@ -50,8 +50,9 @@ def note(f, d, kind='box'):
         return (np.sin(2*np.pi*f*n)+.35*np.sin(4*np.pi*f*n)*np.exp(-6*n)+.15*np.sin(2*np.pi*5.4*f*n)*np.exp(-14*n))*np.exp(-3.2*n)*np.minimum(1, n*400)
     e = np.minimum(1, n/.35)*np.minimum(1, (d-n)/.5)
     return (np.sin(2*np.pi*f*n)+.3*np.sin(2*np.pi*f*1.004*n))*e
-midi = lambda m: 440*2**((m-69)/12)
-mus = np.zeros(N+SR*6); beat = .5
+KEY = L.get('key', 0)
+midi = lambda m: 440*2**((m+KEY-69)/12)
+mus = np.zeros(N+SR*6); beat = L.get('beat', .5)
 def add(buf, s, x, g):
     a = int(s*SR); b = min(len(buf), a+len(x)); buf[a:b] += x[:b-a]*g
 chords = [(60,64,67),(57,60,64),(53,57,60),(55,59,62)]
@@ -93,6 +94,12 @@ if 'five' in T:
 for k in ('sky', 'bye'):
     if k in T: twinkle(T[k]['t0']+.3)
 
+# مؤثرات معرّفة في ملف الحلقة: [النوع، رقم الجملة، الإزاحة بالثواني]
+for i, sc in enumerate(L['scenes']):
+    here = [l for l in lines if l['scene'] == i]
+    for kind, n, off in sc.get('sfx', []):
+        s = here[n]['t0'] + off
+        twinkle(s) if kind == 'twinkle' else add(sfx, s, slide(240, 700, .4), .16)
 mix = vo + mus*1.1 + sfx
 mix = np.tanh(mix*1.15); mix *= .89/np.abs(mix).max()
 with wave.open(f'{out}/mix.wav', 'wb') as w:
@@ -100,7 +107,7 @@ with wave.open(f'{out}/mix.wav', 'wb') as w:
 # فتحة الفم لكل إطار
 frames = int(np.ceil(t*FPS)); hop = SR//FPS
 mouth = [round(float(min(1, np.sqrt(np.mean(vo[int(i/FPS*SR):int(i/FPS*SR)+hop]**2))*5.5)), 2) for i in range(frames)]
-json.dump(dict(vertical=L.get('vertical', False), hook=L.get('hook', ''), fps=FPS, frames=frames, scenes=scenes, lines=lines, mouth=mouth), open(f'{out}/timing.json', 'w'), ensure_ascii=False)
+json.dump(dict(vertical=L.get('vertical', False), hook=L.get('hook', ''), vignette=L.get('vignette', False), fps=FPS, frames=frames, scenes=scenes, lines=lines, mouth=mouth), open(f'{out}/timing.json', 'w'), ensure_ascii=False)
 def ts(x): return f'{int(x//3600):02}:{int(x//60)%60:02}:{int(x)%60:02},{int(x*1000)%1000:03}'
 open(f'{out}/subs.srt', 'w').write('\n'.join(f"{i+1}\n{ts(l['t0'])} --> {ts(l['t1']+.2)}\n{l['sub']}\n" for i, l in enumerate(lines)))
 print('duration', t); [print(s) for s in scenes]

@@ -34,14 +34,14 @@ function mouth(y, w, m, mood = 1) {
 }
 // ————— الشخصيات (الأصل عند القدمين) —————
 function bunduq(t, o = {}) {
-  const { m = 0, mood = 1, look = [0, 0], arm = 0, arm2 = arm, sq = 0 } = o, br = S(t * 2.6) * .012;
+  const { m = 0, mood = 1, look = [0, 0], arm = 0, arm2 = arm, sq = 0, walk = 0 } = o, br = S(t * 2.6) * .012;
   const F = '#e8833a', D = '#c9622a', C = '#ffe6c2';
   g.save(); g.scale(1 + sq - br, 1 - sq + br);
   g.save(); g.translate(60, -60); g.rotate(S(t * 1.9) * .06);           // الذيل
   path('M0 40 C120 60 200 -20 185 -130 C175 -230 70 -260 40 -190 C25 -145 75 -120 95 -150 C100 -90 50 -50 -10 -30Z', D, 6);
   path('M60 10 C130 0 165 -60 155 -130 C148 -185 100 -205 75 -190', null, 0);
   g.beginPath(); g.moveTo(60, 5); g.bezierCurveTo(130, -10, 160, -70, 145, -140); stroke(16, '#f3a463'); g.restore();
-  el(-38, -8, 36, 17, D, 0, 5); el(38, -8, 36, 17, D, 0, 5);
+  el(-38 + walk * 16, -8 - Math.max(0, walk) * 20, 36, 17, D, 0, 5); el(38 - walk * 16, -8 - Math.max(0, -walk) * 20, 36, 17, D, 0, 5);
   limb(-52, -118, -92 - 10 * arm, -90 - 40 * arm, -78 - 42 * arm, -62 - 130 * arm, 24, F);
   limb(52, -118, 92 + 10 * arm2, -90 - 40 * arm2, 78 + 42 * arm2, -62 - 130 * arm2, 24, F);
   path('M-62 -30 C-80 -90 -60 -150 0 -150 C60 -150 80 -90 62 -30 C50 0 -50 0 -62 -30Z', F, 6);
@@ -87,19 +87,19 @@ function turtle(t, o = {}) {
   for (const x of [-92, 92]) path(`M${x - 28} -50 L${x - 28} -8 Q${x} 6 ${x + 28} -8 L${x + 28} -50Z`, '#6fb34d', 6);
   path('M-120 -70 Q-160 -56 -168 -36 Q-138 -36 -112 -46Z', G, 5);
   g.save(); g.translate(168, -112); g.rotate(S(t * 1.8) * .05); path('M-56 60 C-40 20 -40 0 -40 -20 L30 30 C10 50 -20 74 -56 76Z', G, 6); el(0, -22, 58, 52, G, 0, 6); el(30, -2, 13, 8, 'rgba(255,110,100,.5)');
-  g.save(); g.translate(8, 0); eyes(22, -34, 15, 20, t, .7, o.look); mouth(-2, 16, 0); g.restore(); g.restore();
+  g.save(); g.translate(8, 0); eyes(22, -34, 15, 20, t, .7, o.look); mouth(-2, 14, (o.m || 0) * .6, o.mood ?? 1); if (o.cry) for (const k of [0, .5]) { const q = (t * 1.1 + k) % 1; g.globalAlpha *= 1 - q; el(k ? 46 : 0, -10 + q * 62, 6, 10, '#6cc8ff', 0, 2.5); g.globalAlpha /= 1 - q; } g.restore(); g.restore();
   path('M-136 -48 C-132 -160 -70 -196 0 -196 C70 -196 132 -160 136 -48 Q0 -24 -136 -48Z', '#4a9a78', 6);
   for (const [x, y, r] of [[0, -128, 34], [-74, -98, 24], [74, -98, 24], [-34, -74, 16], [36, -74, 16]]) el(x, y, r, r * .85, '#6fbd97', 0, 4);
   path('M-138 -58 Q0 -30 138 -58 L134 -36 Q0 -8 -134 -36Z', '#f0d58a', 5);
 }
 function rabbit(t, o = {}) {
-  const F = '#f4f1fa', P = '#ffb7c9', { look = [0, 0], arm = 0 } = o;
+  const F = '#f4f1fa', P = '#ffb7c9', { look = [0, 0], arm = 0, m = 0, mood = 1 } = o;
   el(70, -46, 24, 24, '#fff', 0, 5); el(-34, -8, 40, 16, F, 0, 5); el(34, -8, 40, 16, F, 0, 5);
   limb(-42, -104, -84, -90 - 40 * arm, -74 - 20 * arm, -56 - 120 * arm, 20, F); limb(42, -104, 84, -90 - 40 * arm, 74 + 20 * arm, -56 - 120 * arm, 20, F);
   path('M-54 -28 C-68 -84 -48 -132 0 -132 C48 -132 68 -84 54 -28 C40 0 -40 0 -54 -28Z', '#7cb8f2', 6);
   for (const s of [-1, 1]) { g.save(); g.scale(s, 1); g.translate(34, -238); g.rotate(.5 + S(t * 2.3 + s) * .06); path('M-20 0 C-30 -60 -16 -112 4 -112 C24 -112 34 -60 20 0Z', F, 6); path('M-8 -8 C-14 -56 -4 -90 4 -90 C12 -90 18 -56 10 -8Z', P, 0); g.restore(); }
   path('M0 -262 C62 -262 90 -226 88 -186 C86 -142 46 -124 0 -124 C-46 -124 -86 -142 -88 -186 C-90 -226 -62 -262 0 -262Z', F, 6);
-  el(-60, -164, 15, 10, P); el(60, -164, 15, 10, P); g.save(); g.translate(0, -196); eyes(34, 0, 20, 26, t, 2.7, look, '#3c5a8a'); mouth(36, 14, 0); el(0, 26, 8, 6, '#ff8fa8'); g.restore();
+  el(-60, -164, 15, 10, P); el(60, -164, 15, 10, P); g.save(); g.translate(0, -196); eyes(34, 0, 20, 26, t, 2.7, look, '#3c5a8a'); mouth(36, 14, m * .6, mood); el(0, 26, 8, 6, '#ff8fa8'); g.restore();
 }
 function bird(t, o = {}) {
   const f = S(t * 22) * .8; path('M40 6 L104 -16 L98 14 L108 34 L44 26Z', '#2f7fd6', 5);
@@ -174,14 +174,15 @@ const SC = {
 window.draw = (t, J, subs = true) => {
   const VT = !!J.vertical, [CW, CH] = VT ? [1080, 1920] : [1920, 1080]; if (cv.width != CW) { cv.width = CW; cv.height = CH; }
   g = cv.getContext('2d'); g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1;
-  const s = J.scenes.find(s => t < s.t1) || J.scenes.at(-1), i = J.scenes.indexOf(s), l = J.lines.find(l => t >= l.t0 && t < l.t1 + .2), v = J.mouth[Math.min(J.mouth.length - 1, Math.round(t * J.fps))] || 0, m = { b: 0, s: 0, o: 0, n: 0 }; if (l) m[l.who] = v;
+  const s = J.scenes.find(s => t < s.t1) || J.scenes.at(-1), i = J.scenes.indexOf(s), l = J.lines.find(l => t >= l.t0 && t < l.t1 + .2), v = J.mouth[Math.min(J.mouth.length - 1, Math.round(t * J.fps))] || 0, m = { b: 0, s: 0, o: 0, n: 0, t: 0, r: 0 }; if (l) m[l.who] = v;
   const lt = t - s.t0, d = s.t1 - s.t0; V = VT ? VIEW[s.id] : null; g.save(); if (V) { const k = 1080 / V.w; g.translate(540, 1290); g.scale(k, k); g.translate(-V.cx, -960); } SC[s.id](lt, d, m, J.lines.filter(l => l.scene == i).map(l => ({ ...l, t0: l.t0 - s.t0, t1: l.t1 - s.t0 }))); g.restore();
-  if (VT && t < 3.2 && J.hook) { g.save(); g.globalAlpha = cl((3.2 - t) / .3); wrap(J.hook, 800, 130).forEach((x, i) => at(540, 330 + i * 165, .8 + .2 * back(t / .4 + .3), 0, () => title(x, 0, 0, 130))); g.restore(); }
+  if (J.vignette) foreground(t, CW, CH, !s.id.startsWith('title'));
+  if (VT && t < 3.2 && J.hook && !s.id.startsWith('title')) { g.save(); g.globalAlpha = cl((3.2 - t) / .3); wrap(J.hook, 800, 130).forEach((x, i) => at(540, 330 + i * 165, .8 + .2 * back(t / .4 + .3), 0, () => title(x, 0, 0, 130))); g.restore(); }
   // انتقال دائري بين المشاهد
   const e = Math.min(i ? lt / .4 : 1, i < J.scenes.length - 1 ? (d - lt) / .4 : 1); if (e < 1) { g.beginPath(); g.rect(0, 0, CW, CH); g.moveTo(CW / 2 + 1150 * ez(e), VT ? 1000 : 560); g.arc(CW / 2, VT ? 1000 : 560, 1150 * ez(e), 0, 2 * PI, true); g.fillStyle = '#1d1b57'; g.fill('evenodd'); }
   if (i == J.scenes.length - 1 && d - lt < .8) { g.globalAlpha = 1 - (d - lt) / .8; g.fillStyle = '#1d1b57'; g.fillRect(0, 0, CW, CH); g.globalAlpha = 1; }
   if (VT && l) return caption(l.sub, 540, 1450, 74, 860);
-  if (subs && l && s.id != 'title' && s.id != 'bye') caption(l.sub, 960, 1000, 60, 1650);
+  if (subs && l && !['title', 'bye', 'bye2'].includes(s.id)) caption(l.sub, 960, 1000, 60, 1650);
 };
 // ————— مشاهد المقاطع العمودية —————
 SC.ask = (t, d, m) => { forest(t); at(960, 60, Math.max(.001, back((t - .2) / .6)), S(t * 2) * .02, () => title('ماذا يفعل بندق؟', 0, 0, 125)); shadow(850, GY, 130); at(850, GY, 1.25, S(t * 2) * .02, () => bunduq(t, { m: m.b, look: [.1, 0], arm: .2, arm2: .5 + .15 * S(t * 4) })); shadow(1270, GY, 80); at(1270, 870, 1.05, 0, () => nejma(t, { mood: -1, look: [-.6, -.1], lit: .7 })); };

@@ -5,7 +5,7 @@ const open = async b => { const p = await b.newPage(); p.on('pageerror', e => { 
 const shot = async (p, q) => Buffer.from((await p.evaluate(q => document.getElementById('c').toDataURL('image/' + q, .95), q)).split(',')[1], 'base64');
 (async () => {
   const b = await chromium.launch({ args: ['--allow-file-access-from-files'] }), a = process.argv.slice(2);
-  if (a[0] == '--art') { for (const k of ['logo', 'banner', 'thumb']) { const p = await open(b); await p.evaluate(k => art[k](), k); fs.writeFileSync(path.join(a[1], { logo: 'logo.png', banner: 'banner.png', thumb: 'thumbnail-01.png' }[k]), await shot(p, 'png')); } return b.close(); }
+  if (a[0] == '--art') { for (const k of ['logo', 'banner', 'thumb', 'thumb2', 'thumb3']) { const p = await open(b); await p.evaluate(k => art[k](), k); fs.writeFileSync(path.join(a[1], { logo: 'logo.png', banner: 'banner.png', thumb: 'thumbnail-01.png', thumb2: 'thumbnail-02.png', thumb3: 'thumbnail-03.png' }[k]), await shot(p, 'png')); } return b.close(); }
   if (a[0] == '--still') { const J = JSON.parse(fs.readFileSync(a[1])), p = await open(b); for (const t of a.slice(3)) { await p.evaluate(([t, J]) => draw(t, J), [+t, J]); fs.writeFileSync(path.join(a[2], `s${String(t).padStart(6, '0')}.jpg`), await shot(p, 'jpeg')); } return b.close(); }
   const [tj, wav, out] = a, J = JSON.parse(fs.readFileSync(tj)), n = J.frames, parts = [];
   await Promise.all([...Array(W).keys()].map(async w => {
