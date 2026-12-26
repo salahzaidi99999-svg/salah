@@ -1,0 +1,667 @@
+{
+ "store": {
+  "name": "shosho dz",
+  "title": "شوشوات، إكسسوارات وجوارب للبنات",
+  "sub": "خيري اللون اللي يعجبك، اطلبي من الموقع في دقيقة، وتخلّصي كي توصلك.",
+  "about": "متجر جزائري لشوشوات الشعر، الإكسسوارات والجوارب للبنات.",
+  "wa": "0773824066",
+  "phone": "",
+  "addr": "",
+  "hours": "",
+  "cur": "د.ج",
+  "feeHome": null,
+  "feeDesk": null,
+  "pay": "الدفع عند الاستلام.",
+  "policy": "",
+  "ig": "",
+  "fb": "",
+  "tt": "",
+  "hero": "velvet",
+  "dz": true,
+  "img": "/img/hero.webp"
+ },
+ "deps": [
+  {
+   "id": "shosho",
+   "name": "شوشوات",
+   "title": "شوشوات الشعر",
+   "img": "/img/dep-shosho.webp"
+  },
+  {
+   "id": "acc",
+   "name": "إكسسوارات",
+   "title": "إكسسوارات الشعر",
+   "img": "/img/dep-acc.webp"
+  },
+  {
+   "id": "socks",
+   "name": "جوارب",
+   "title": "جوارب البنات",
+   "img": "/img/dep-socks.webp"
+  }
+ ],
+ "products": [
+  {
+   "id": "satin",
+   "dep": "shosho",
+   "name": "شوشو ساتان",
+   "cat": "ساتان",
+   "price": 150,
+   "was": null,
+   "desc": "ساتان يلمع ورطب، ما يقطعش الشعر. لكل يوم وللمناسبات.",
+   "colors": [
+    "أحمر",
+    "أسود",
+    "بيج",
+    "فوشي"
+   ],
+   "stock": {
+    "مقاس واحد": null
+   },
+   "img": [
+    "/img/satin-red.webp",
+    "/img/satin-black.webp",
+    "/img/satin-beige.webp",
+    "/img/satin-fuchsia.webp"
+   ],
+   "hide": false,
+   "demo": true,
+   "cimg": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "velvet",
+   "dep": "shosho",
+   "name": "شوشو قطيفة",
+   "cat": "قطيفة",
+   "price": 180,
+   "was": null,
+   "desc": "قطيفة منفوخة وثقيلة، تشد الشعر الكثيف مليح.",
+   "colors": [
+    "أخضر",
+    "قهوي",
+    "أسود"
+   ],
+   "stock": {
+    "مقاس واحد": null
+   },
+   "img": [
+    "/img/velvet-green.webp",
+    "/img/velvet-brown.webp",
+    "/img/velvet-black.webp"
+   ],
+   "hide": false,
+   "demo": true,
+   "cimg": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "bow",
+   "dep": "shosho",
+   "name": "شوشو بالفيونكة",
+   "cat": "ساتان",
+   "price": 250,
+   "was": null,
+   "desc": "ساتان بفيونكة كبيرة وزوج ذيول. يليق على ذيل حصان.",
+   "colors": [
+    "أصفر",
+    "أبيض",
+    "ليلا"
+   ],
+   "stock": {
+    "مقاس واحد": null
+   },
+   "img": [
+    "/img/bow-yellow.webp",
+    "/img/bow-white.webp",
+    "/img/bow-lilac.webp"
+   ],
+   "hide": false,
+   "demo": true,
+   "cimg": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "vichy",
+   "dep": "shosho",
+   "name": "شوشو فيشي",
+   "cat": "قطن",
+   "price": 170,
+   "was": null,
+   "desc": "قطن خفيف بمربعات فيشي.",
+   "colors": [
+    "سماوي",
+    "أحمر"
+   ],
+   "stock": {
+    "مقاس واحد": null
+   },
+   "img": [
+    "/img/vichy-sky.webp",
+    "/img/vichy-red.webp"
+   ],
+   "hide": false,
+   "demo": true,
+   "cimg": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "dots",
+   "dep": "shosho",
+   "name": "شوشو منقّط",
+   "cat": "قطن",
+   "price": 170,
+   "was": null,
+   "desc": "قطن بنقاط بيضاء.",
+   "colors": [
+    "أزرق",
+    "أحمر"
+   ],
+   "stock": {
+    "مقاس واحد": null
+   },
+   "img": [
+    "/img/dots-blue.webp",
+    "/img/dots-red.webp"
+   ],
+   "hide": false,
+   "demo": true,
+   "cimg": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "pearl",
+   "dep": "shosho",
+   "name": "شوشو باللؤلؤ",
+   "cat": "ساتان",
+   "price": 280,
+   "was": null,
+   "desc": "حبات لؤلؤ مخيطة على الساتان. فيه حبات صغار، ما يليقش للأقل من 3 سنين.",
+   "colors": [
+    "أبيض",
+    "أسود"
+   ],
+   "stock": {
+    "مقاس واحد": null
+   },
+   "img": [
+    "/img/pearl-white.webp",
+    "/img/pearl-black.webp"
+   ],
+   "hide": false,
+   "demo": true,
+   "cimg": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "leo",
+   "dep": "shosho",
+   "name": "شوشو نمري",
+   "cat": "ساتان",
+   "price": 200,
+   "was": null,
+   "desc": "نقشة نمر على ساتان بيج.",
+   "colors": [
+    "بيج"
+   ],
+   "stock": {
+    "مقاس واحد": null
+   },
+   "img": [
+    "/img/leo-beige.webp"
+   ],
+   "hide": false,
+   "demo": true
+  },
+  {
+   "id": "pack",
+   "dep": "shosho",
+   "name": "باك 3 شوشوات",
+   "cat": "باكات",
+   "price": 400,
+   "was": null,
+   "desc": "ثلاث شوشوات ساتان: بيج، قهوي وأسود.",
+   "colors": [],
+   "stock": {
+    "مقاس واحد": null
+   },
+   "img": [
+    "/img/pack.webp"
+   ],
+   "hide": false,
+   "demo": true
+  },
+  {
+   "id": "headband",
+   "dep": "acc",
+   "name": "طوق قطيفة محشي",
+   "cat": "أطواق",
+   "price": 450,
+   "was": null,
+   "desc": "طوق عريض محشي ومغلف بالقطيفة، ما يزيّرش على الراس.",
+   "colors": [
+    "فوشي",
+    "أسود",
+    "أخضر"
+   ],
+   "stock": {
+    "مقاس واحد": null
+   },
+   "img": [
+    "/img/headband-fuchsia.webp",
+    "/img/headband-black.webp",
+    "/img/headband-green.webp"
+   ],
+   "hide": false,
+   "demo": true,
+   "cimg": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "bowclip",
+   "dep": "acc",
+   "name": "فيونكة ساتان بمشبك",
+   "cat": "مشابك",
+   "price": 300,
+   "was": null,
+   "desc": "فيونكة كبيرة بمشبك من اللور، تتحط على نص شعر ولا ضفيرة.",
+   "colors": [
+    "فوشي",
+    "أسود",
+    "أبيض"
+   ],
+   "stock": {
+    "مقاس واحد": null
+   },
+   "img": [
+    "/img/bowclip-fuchsia.webp",
+    "/img/bowclip-black.webp",
+    "/img/bowclip-white.webp"
+   ],
+   "hide": false,
+   "demo": true,
+   "cimg": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "barrette",
+   "dep": "acc",
+   "name": "زوج مشابك لؤلؤ",
+   "cat": "مشابك",
+   "price": 350,
+   "was": null,
+   "desc": "زوج مشابك بلون ذهبي وحبات لؤلؤ.",
+   "colors": [],
+   "stock": {
+    "مقاس واحد": null
+   },
+   "img": [
+    "/img/barrette.webp"
+   ],
+   "hide": false,
+   "demo": true
+  },
+  {
+   "id": "rib",
+   "dep": "socks",
+   "name": "جوارب قطن مضلّعة",
+   "cat": "جوارب عادية",
+   "price": 200,
+   "was": null,
+   "desc": "قطن رطب بحاشية مضلّعة ما تزيّرش. السعر للزوج.",
+   "colors": [
+    "أبيض",
+    "أسود",
+    "بيج"
+   ],
+   "stock": {
+    "24-28": null,
+    "29-33": null,
+    "34-38": null,
+    "39-42": null
+   },
+   "img": [
+    "/img/rib-white.webp",
+    "/img/rib-black.webp",
+    "/img/rib-beige.webp"
+   ],
+   "hide": false,
+   "demo": true,
+   "cimg": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "stripe",
+   "dep": "socks",
+   "name": "جوارب مخططة",
+   "cat": "جوارب بالرسم",
+   "price": 220,
+   "was": null,
+   "desc": "خطوط بيضاء على قطن ملوّن. السعر للزوج.",
+   "colors": [
+    "فوشي",
+    "سماوي"
+   ],
+   "stock": {
+    "24-28": null,
+    "29-33": null,
+    "34-38": null,
+    "39-42": null
+   },
+   "img": [
+    "/img/stripe-fuchsia.webp",
+    "/img/stripe-sky.webp"
+   ],
+   "hide": false,
+   "demo": true,
+   "cimg": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "heart",
+   "dep": "socks",
+   "name": "جوارب بالقلوب",
+   "cat": "جوارب بالرسم",
+   "price": 220,
+   "was": null,
+   "desc": "قلوب منسوجة في القماش. السعر للزوج.",
+   "colors": [
+    "أبيض",
+    "ليلا"
+   ],
+   "stock": {
+    "24-28": null,
+    "29-33": null,
+    "34-38": null,
+    "39-42": null
+   },
+   "img": [
+    "/img/heart-white.webp",
+    "/img/heart-lilac.webp"
+   ],
+   "hide": false,
+   "demo": true,
+   "cimg": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "frill",
+   "dep": "socks",
+   "name": "جوارب بالكشكش",
+   "cat": "جوارب بالكشكش",
+   "price": 250,
+   "was": null,
+   "desc": "قصيرة، بكشكش في الحاشية. تليق مع الفساتين والصباط. السعر للزوج.",
+   "colors": [
+    "أبيض",
+    "أسود"
+   ],
+   "stock": {
+    "24-28": null,
+    "29-33": null,
+    "34-38": null
+   },
+   "img": [
+    "/img/frill-white.webp",
+    "/img/frill-black.webp"
+   ],
+   "hide": false,
+   "demo": true,
+   "cimg": [
+    0,
+    1
+   ]
+  }
+ ],
+ "fees": {
+  "1": [
+   1100,
+   600
+  ],
+  "2": [
+   700,
+   400
+  ],
+  "3": [
+   900,
+   500
+  ],
+  "4": [
+   800,
+   400
+  ],
+  "5": [
+   800,
+   400
+  ],
+  "6": [
+   700,
+   400
+  ],
+  "7": [
+   900,
+   500
+  ],
+  "8": [
+   1100,
+   600
+  ],
+  "9": [
+   500,
+   250
+  ],
+  "10": [
+   650,
+   400
+  ],
+  "11": [
+   1300,
+   800
+  ],
+  "12": [
+   800,
+   500
+  ],
+  "13": [
+   800,
+   400
+  ],
+  "14": [
+   800,
+   400
+  ],
+  "15": [
+   650,
+   400
+  ],
+  "16": [
+   400,
+   200
+  ],
+  "17": [
+   900,
+   500
+  ],
+  "18": [
+   700,
+   400
+  ],
+  "19": [
+   700,
+   400
+  ],
+  "20": [
+   800,
+   400
+  ],
+  "21": [
+   700,
+   400
+  ],
+  "22": [
+   700,
+   400
+  ],
+  "23": [
+   700,
+   400
+  ],
+  "24": [
+   800,
+   400
+  ],
+  "25": [
+   700,
+   400
+  ],
+  "26": [
+   600,
+   400
+  ],
+  "27": [
+   700,
+   400
+  ],
+  "28": [
+   800,
+   500
+  ],
+  "29": [
+   700,
+   400
+  ],
+  "30": [
+   1000,
+   500
+  ],
+  "31": [
+   700,
+   400
+  ],
+  "32": [
+   1000,
+   500
+  ],
+  "33": [
+   1300,
+   600
+  ],
+  "34": [
+   700,
+   400
+  ],
+  "35": [
+   600,
+   350
+  ],
+  "36": [
+   800,
+   400
+  ],
+  "37": [
+   1300,
+   600
+  ],
+  "38": [
+   800,
+   400
+  ],
+  "39": [
+   900,
+   500
+  ],
+  "40": [
+   800,
+   500
+  ],
+  "41": [
+   800,
+   500
+  ],
+  "42": [
+   600,
+   350
+  ],
+  "43": [
+   700,
+   400
+  ],
+  "44": [
+   600,
+   400
+  ],
+  "45": [
+   1000,
+   500
+  ],
+  "46": [
+   700,
+   400
+  ],
+  "47": [
+   1000,
+   500
+  ],
+  "48": [
+   700,
+   400
+  ],
+  "49": [
+   1300,
+   600
+  ],
+  "51": [
+   900,
+   500
+  ],
+  "52": [
+   1300,
+   null
+  ],
+  "53": [
+   1300,
+   600
+  ],
+  "55": [
+   900,
+   500
+  ],
+  "57": [
+   900,
+   null
+  ],
+  "58": [
+   1000,
+   500
+  ]
+ }
+}
