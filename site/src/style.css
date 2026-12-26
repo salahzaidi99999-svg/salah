@@ -118,3 +118,5 @@ header.top{background:#fff;color:var(--ink);box-shadow:0 1px 0 var(--line)}.top 
 @media(max-width:640px){.top .logo{margin:0 0 0 auto!important}.pg{justify-content:flex-end;padding-inline-end:10px}.sl>div{padding-block:10px}}
 .sl{grid-template-rows:minmax(0,1fr);height:100%}
 .nw{background:var(--olive);color:#fff;border-radius:99px;min-width:20px;text-align:center;font-size:13px;line-height:20px;padding:0 5px;display:inline-block}.nw[hidden]{display:none}.h2r .nw{margin-inline-start:6px}#menu .nw{margin-inline-start:8px}@media(max-width:640px){#mgl{display:none}}
+#acc>*{display:flex;align-items:center;gap:7px;font-weight:600;padding:0 8px;min-height:44px;text-decoration:none;white-space:nowrap;margin:0;font-size:15px}#acc svg{width:25px;height:25px;flex:none}#menu nav>:is(a,button) svg{width:26px;height:26px;margin-inline-end:10px;vertical-align:middle}@media(max-width:640px){#acc>*{font-size:13px;gap:5px;padding:0 4px}#acc svg{width:22px;height:22px}}
+#menu nav>button[data-a=out]{padding-inline:0;min-height:60px;font:inherit;font-size:17px;font-weight:600}
