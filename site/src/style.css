@@ -117,3 +117,4 @@ header.top{background:#fff;color:var(--ink);box-shadow:0 1px 0 var(--line)}.top 
 .circ{justify-content:flex-start}.circ button:first-child{margin-inline-start:auto}.circ button:last-child{margin-inline-end:auto}@media(min-width:901px){.side{gap:4px}.side button{min-height:28px;padding-block:0}.circ{gap:18px}}
 @media(max-width:640px){.top .logo{margin:0 0 0 auto!important}.pg{justify-content:flex-end;padding-inline-end:10px}.sl>div{padding-block:10px}}
 .sl{grid-template-rows:minmax(0,1fr);height:100%}
+.nw{background:var(--olive);color:#fff;border-radius:99px;min-width:20px;text-align:center;font-size:13px;line-height:20px;padding:0 5px;display:inline-block}.nw[hidden]{display:none}.h2r .nw{margin-inline-start:6px}#menu .nw{margin-inline-start:8px}@media(max-width:640px){#mgl{display:none}}
