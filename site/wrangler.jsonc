@@ -5,5 +5,5 @@
   "workers_dev": true,
   "triggers": { "crons": ["41 */3 * * *"] },
   "d1_databases": [{ "binding": "DB", "database_name": "shosho-dz", "database_id": "ff8a0eb3-cba4-4355-8cd6-675bfdbb99a8" }],
-  "rules": [{ "type": "Text", "globs": ["**/*.txt"], "fallthrough": true }, { "type": "Data", "globs": ["**/*.webp"], "fallthrough": true }]
+  "rules": [{ "type": "Text", "globs": ["**/*.txt"], "fallthrough": true }, { "type": "Data", "globs": ["**/*.webp", "**/*.png"], "fallthrough": true }]
 }

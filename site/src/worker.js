@@ -262,6 +262,14 @@ async function api(q, env, u) {
     if (o && o !== u.origin) throw new Bad("ممنوع.", 403);
   }
   if (P === "/order" && M === "POST") return order(q, env);
+  if (P === "/track" && M === "POST") {
+    const b = await body(q, 1e3), ref = str(b.ref, 20).toUpperCase().replace(/\s/g, ""), phone = phoneOf(b.phone);
+    if (!await under(env, "t:" + ip(q), 20, 900)) throw new Bad("محاولات كثيرة. استناي ربع ساعة.", 429, "many");
+    const r = phone && await env.DB.prepare("SELECT doc,trk FROM orders WHERE ref=? AND phone=?").bind(ref, phone).first();
+    if (!r) throw new Bad("ما لقيناش طلب بهذا الرقم والهاتف. تأكدي منهم وعاودي.", 404, "none");
+    const o = JSON.parse(r.doc), T = { "جديد": [0, "وصلنا طلبك، راح نتصلو بيك"], "ما ردّش": [0, "عيطنالك وما رديتيش، راح نعاودو"], "مؤكد": [1, "تأكد طلبك ونوجدوه"], "مع شركة التوصيل": [2, "طلبك عند شركة التوصيل"], "تم التسليم": [3, "وصلك طلبك"], "مرتجع": [-1, "رجع الطلب للمحل"], "ملغي": [-1, "الطلب تلغى"] }[o.st] || [0, "وصلنا طلبك"];
+    return J({ step: T[0], msg: T[1], trk: r.trk || "", total: o.total, items: (o.items || []).map((l) => ({ name: l.name, size: l.size, color: l.color, n: l.n })) });
+  }
   if (P === "/communes" && M === "GET") {
     const w = +u.searchParams.get("w");
     if (!allCommunes[w]) throw new Bad("الولاية غير معروفة.", 404);
@@ -401,7 +409,7 @@ async function api(q, env, u) {
   }
   throw new Bad("ما كاينش.", 404);
 }
-var CSP = "default-src 'none'; script-src 'self' https://connect.facebook.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob: https://www.facebook.com; media-src 'self'; connect-src 'self' https://www.facebook.com https://connect.facebook.net; frame-src https://www.facebook.com; form-action 'self' https://www.facebook.com; base-uri 'none'; frame-ancestors 'none'";
+var CSP = "default-src 'none'; script-src 'self' https://connect.facebook.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob: https://www.facebook.com; media-src 'self'; connect-src 'self' https://www.facebook.com https://connect.facebook.net; frame-src https://www.facebook.com; form-action 'self' https://www.facebook.com; manifest-src 'self'; base-uri 'none'; frame-ancestors 'none'";
 async function page(env, u, pid) {
   const { data, rev } = await site(env), p = pid && data.products.find((p2) => p2.id === pid && !p2.hide);
   if (pid && !p) return Response.redirect(u.origin + "/", 302);
@@ -409,7 +417,7 @@ async function page(env, u, pid) {
   const js = JSON.stringify({ ...data, srv: true, rev }).replace(/</g, "\\u003c");
   return new Response(`<!DOCTYPE html>
 <html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>${esc(t)}</title>${data.products.some((x) => x.demo) ? '<meta name="robots" content="noindex">' : ""}<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="${esc(ds)}"><meta property="og:title" content="${esc(t)}"><meta property="og:description" content="${esc(ds)}"><meta property="og:type" content="website"><meta property="og:url" content="${esc(u.origin + u.pathname)}">${og ? `<meta property="og:image" content="${esc(og)}">` : ""}<meta name="theme-color" content="#d40f6b">
-<link rel="icon" href="/icon.svg"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="${esc(FONT)}"><style id="css">${css}</style></head><body><div id="site">${bodyHtml}</div>
+<link rel="icon" href="/icon.svg"><link rel="manifest" href="/app.webmanifest"><link rel="apple-touch-icon" href="/icon-192.png"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="${esc(FONT)}"><style id="css">${css}</style></head><body><div id="site">${bodyHtml}</div>
 <script type="application/json" id="data">${js}<\/script><script id="app" src="/app.js?v=${V}"><\/script></body></html>`, { headers: { "content-type": "text/html; charset=utf-8", "cache-control": "no-cache", "content-security-policy": CSP, "x-content-type-options": "nosniff", "referrer-policy": "strict-origin-when-cross-origin", "strict-transport-security": "max-age=31536000" } });
 }
 export default {
@@ -426,6 +434,10 @@ export default {
       if (f) {
         const h = { "content-type": f[1], "cache-control": "public, max-age=" + (u.searchParams.has("v") ? "31536000, immutable" : "604800"), etag: `"${f[2]}"`, "x-content-type-options": "nosniff" };
         return (q.headers.get("if-none-match") || "").includes(f[2]) ? new Response(null, { status: 304, headers: h }) : new Response(f[0], { headers: h });
+      }
+      if (u.pathname === "/app.webmanifest") {
+        const s = (await site(env)).data.store;
+        return new Response(JSON.stringify({ name: s.name, short_name: s.name, description: s.about, lang: "ar", dir: "rtl", start_url: "/", display: "standalone", background_color: "#ffffff", theme_color: "#d40f6b", icons: [192, 512].map((n) => ({ src: `/icon-${n}.png`, sizes: `${n}x${n}`, type: "image/png", purpose: "any" })) }), { headers: { "content-type": "application/manifest+json; charset=utf-8", "cache-control": "public, max-age=3600" } });
       }
       const m = u.pathname.match(/^\/p\/([\w-]{1,40})$/);
       if (u.pathname === "/" || m) return await page(env, u, m?.[1]);
