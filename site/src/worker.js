@@ -178,6 +178,7 @@ var same = (a, b) => {
   for (let i = 0; i < a.length; i++) x |= a.charCodeAt(i) ^ b.charCodeAt(i);
   return !x;
 };
+var mailOk = async (env, m) => !env.OWNER_EMAIL || same(await sha(String(m || "").trim().toLowerCase().slice(0, 200)), await sha(env.OWNER_EMAIL.trim().toLowerCase()));
 var cookie = (q) => (q.headers.get("cookie") || "").match(/(?:^|;\s*)s=([0-9a-f]{64})/)?.[1];
 var owner = async (q, env) => {
   const c = cookie(q);
@@ -277,10 +278,11 @@ async function api(q, env, u) {
     if (P === "/setup") {
       if (c) throw new Bad("كلمة السر محطوطة من قبل. ادخل بها.", 409);
       if (!env.SETUP_CODE || !same(await sha(String(b.code)), await sha(env.SETUP_CODE))) throw new Bad("الرابط غالط.", 403);
+      if (!await mailOk(env, b.mail)) throw new Bad("هذا البريد ماشي تاع صاحب المحل.", 403, "mail");
       await setPass(env, b.pass);
     } else {
-      const good = !!c && same(await pw(env, c.v.salt, String(b.pass || "").slice(0, 200)), c.v.h);
-      if (!good) throw new Bad("كلمة السر غالطة.", 403, "pass");
+      const good = await mailOk(env, b.mail) && !!c && same(await pw(env, c.v.salt, String(b.pass || "").slice(0, 200)), c.v.h);
+      if (!good) throw new Bad("البريد ولا كلمة السر غالطين.", 403, "pass");
     }
     await env.DB.prepare("DELETE FROM hits WHERE k=? OR exp<?").bind("l:" + ip(q), Date.now()).run();
     await env.DB.prepare("DELETE FROM sess WHERE exp<?").bind(Date.now()).run();
