@@ -459,7 +459,7 @@ async function api(q, env, u, ctx) {
   }
   if ((P === "/login" || P === "/setup") && M === "POST") {
     const b = await body(q, 2e3);
-    if (!await under(env, "l:" + ip(q), 8, 900) || !await under(env, "l:all", 300, 86400)) throw new Bad("محاولات كثيرة. استنى ربع ساعة.", 429, "many");
+    if (!await under(env, "l:" + ip(q), 10, 60)) throw new Bad("محاولات كثيرة. استنى دقيقة وعاود.", 429, "many");
     const c = await get(env, "pass");
     if (P === "/setup") {
       if (c) throw new Bad("كلمة السر محطوطة من قبل. ادخل بها.", 409);
@@ -538,7 +538,7 @@ async function api(q, env, u, ctx) {
   }
   if (P === "/pass" && M === "POST") {
     const b = await body(q, 2e3), c = await get(env, "pass");
-    if (!await under(env, "l:" + ip(q), 8, 900)) throw new Bad("محاولات كثيرة. استنى ربع ساعة.", 429, "many");
+    if (!await under(env, "l:" + ip(q), 10, 60)) throw new Bad("محاولات كثيرة. استنى دقيقة وعاود.", 429, "many");
     if (!same(await pw(env, c.v.salt, String(b.old || "").slice(0, 200)), c.v.h)) throw new Bad("كلمة السر القديمة غالطة.", 403, "pass");
     const mail = b.mail === void 0 ? c.v.mail : email(b.mail);
     if (!b.pass) {
