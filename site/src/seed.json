@@ -463,6 +463,438 @@
    ]
   },
   {
+   "id": "bondo-bag",
+   "dep": "shosho",
+   "name": "كيس بوندو",
+   "cat": "باكات",
+   "price": 150,
+   "was": null,
+   "desc": "كيس فيه بوندو طري ما يقطعش الشعر، للمدرسة ولكل يوم. السومة للكيس. تصاور الطفلة للتوضيح برك.",
+   "colors": [
+    "ملوّن",
+    "أسود وأبيض"
+   ],
+   "stock": {
+    "مقاس واحد": null
+   },
+   "img": [
+    "/img/d-bag-col.webp",
+    "/img/d-bag-bw.webp",
+    "/img/d-bag-girl.webp"
+   ],
+   "hide": false,
+   "cimg": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "bow-satin",
+   "dep": "acc",
+   "name": "فيونكة ساتان كبيرة",
+   "cat": "مشابك",
+   "price": 250,
+   "was": null,
+   "desc": "فيونكة كبيرة بقماش ساتان يلمع، للمناسبات ولكل يوم. السومة للحبة. تصاور الطفلة للتوضيح برك.",
+   "colors": [
+    "أحمر",
+    "أسود",
+    "كريمي",
+    "بني فاتح"
+   ],
+   "stock": {
+    "مقاس واحد": null
+   },
+   "img": [
+    "/img/d-satinbow-red.webp",
+    "/img/d-satinbow-black.webp",
+    "/img/d-satinbow-cream.webp",
+    "/img/d-satinbow-brown.webp",
+    "/img/d-satinbow-girl-red.webp",
+    "/img/d-satinbow-girl-black.webp",
+    "/img/d-satinbow-girl-cream.webp",
+    "/img/d-satinbow-girl-brown.webp"
+   ],
+   "hide": false,
+   "cimg": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "band-heart",
+   "dep": "acc",
+   "name": "بوندانة بالقلب",
+   "cat": "بوندانات",
+   "price": 250,
+   "was": null,
+   "desc": "بوندانة مطاطية طرية، عليها قلب كاروهات منفوخ بحاشية دونتيل ووجه صغير. السومة للحبة.",
+   "colors": [
+    "بيج بقلب بني",
+    "أبيض بقلب بيج"
+   ],
+   "stock": {
+    "مقاس واحد": null
+   },
+   "img": [
+    "/img/d-hband-beige.webp",
+    "/img/d-hband-white.webp",
+    "/img/d-hband-all.webp"
+   ],
+   "hide": false,
+   "cimg": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "comb-mirror",
+   "dep": "acc",
+   "name": "مشطة ومراية بالودنين",
+   "cat": "مشطات",
+   "price": 200,
+   "was": null,
+   "desc": "مشطة ومعاها مراية بودنين صغار، وقلب مقصوص في اليد. خفاف ويدخلو في الصاك. السومة للزوج: مشطة ومراية.",
+   "colors": [
+    "موف",
+    "أزرق",
+    "وردي",
+    "شفاف"
+   ],
+   "stock": {
+    "مقاس واحد": null
+   },
+   "img": [
+    "/img/d-comb-lilac.webp",
+    "/img/d-comb-blue.webp",
+    "/img/d-comb-pink.webp",
+    "/img/d-comb-clear.webp",
+    "/img/d-comb-all.webp"
+   ],
+   "hide": false,
+   "cimg": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "claws-6",
+   "dep": "acc",
+   "name": "كارطة 6 كرابات صغار",
+   "cat": "مشابك",
+   "price": 200,
+   "was": null,
+   "desc": "6 كرابات صغار بـ 6 ألوان في كارطة وحدة. اختاري الشكل. السومة للكارطة كاملة. تصاور الطفلة للتوضيح برك.",
+   "colors": [
+    "مموّج",
+    "وردة",
+    "مقوّس"
+   ],
+   "stock": {
+    "مقاس واحد": null
+   },
+   "img": [
+    "/img/d-claw6-wave.webp",
+    "/img/d-claw6-flower.webp",
+    "/img/d-claw6-curve.webp",
+    "/img/d-claw6-girl.webp"
+   ],
+   "hide": false,
+   "cimg": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "bow-glitter",
+   "dep": "acc",
+   "name": "زوج فيونكات يلمعو",
+   "cat": "مشابك",
+   "price": 150,
+   "was": null,
+   "desc": "فيونكتين صغار بقماش شفاف يلمع. الموديل يجي سادة ولا بحجرة في الوسط، حسب الموجود. السومة للزوج. تصاور الطفلة للتوضيح برك.",
+   "colors": [
+    "أبيض",
+    "كريمي"
+   ],
+   "stock": {
+    "مقاس واحد": null
+   },
+   "img": [
+    "/img/d-glit-white.webp",
+    "/img/d-glit-cream.webp",
+    "/img/d-glit-girl-white.webp",
+    "/img/d-glit-girl-cream.webp",
+    "/img/d-glit-more.webp"
+   ],
+   "hide": false,
+   "cimg": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "clip-tweed",
+   "dep": "acc",
+   "name": "زوج فيونكات تويد باللؤلؤة",
+   "cat": "مشابك",
+   "price": 250,
+   "was": null,
+   "desc": "مساكين على شكل فيونكة بقماش تويد يلمع، في الوسط وردة بلؤلؤة. السومة للزوج. تصاور الطفلة للتوضيح برك.",
+   "colors": [
+    "بني",
+    "أبيض وذهبي"
+   ],
+   "stock": {
+    "مقاس واحد": null
+   },
+   "img": [
+    "/img/d-tweed-brown.webp",
+    "/img/d-tweed-white.webp",
+    "/img/d-tweed-girl-brown.webp",
+    "/img/d-tweed-girl-white.webp"
+   ],
+   "hide": false,
+   "cimg": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "clip-rose",
+   "dep": "acc",
+   "name": "زوج مساكات وردة كبيرة",
+   "cat": "مشابك",
+   "price": 300,
+   "was": null,
+   "desc": "وردتين كبار بقماش تويد وفي الوسط لؤلؤة. السومة للزوج. تصاور الطفلة للتوضيح برك.",
+   "colors": [
+    "بني",
+    "أبيض وذهبي"
+   ],
+   "stock": {
+    "مقاس واحد": null
+   },
+   "img": [
+    "/img/d-rose2-brown.webp",
+    "/img/d-rose2-white.webp",
+    "/img/d-rose2-girl-brown.webp",
+    "/img/d-rose2-girl-white.webp"
+   ],
+   "hide": false,
+   "cimg": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "bow-smile",
+   "dep": "acc",
+   "name": "فيونكة كبيرة بزر ذهبي",
+   "cat": "مشابك",
+   "price": 250,
+   "was": null,
+   "desc": "فيونكة قماش كبيرة، في الوسط زر ذهبي مكتوب عليه Smile. السومة للحبة. تصاور الطفلة للتوضيح برك.",
+   "colors": [
+    "أسود",
+    "كريمي"
+   ],
+   "stock": {
+    "مقاس واحد": null
+   },
+   "img": [
+    "/img/d-smile-black.webp",
+    "/img/d-smile-cream.webp",
+    "/img/d-smile-girl-black.webp",
+    "/img/d-smile-girl-cream.webp"
+   ],
+   "hide": false,
+   "cimg": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "stars-10",
+   "dep": "acc",
+   "name": "كارطة 10 نجوم ملوّنة",
+   "cat": "مشابك",
+   "price": 300,
+   "was": null,
+   "desc": "10 مساكات على شكل نجمة بألوان مخلطة في كارطة وحدة. السومة للكارطة كاملة. التصويرة على الشعر للتوضيح برك.",
+   "colors": [
+    "ألوان مخلطة"
+   ],
+   "stock": {
+    "مقاس واحد": null
+   },
+   "img": [
+    "/img/d-star10.webp",
+    "/img/d-star10-girl.webp",
+    "/img/d-star10-a.webp"
+   ],
+   "hide": false,
+   "cimg": [
+    0
+   ]
+  },
+  {
+   "id": "card-girls",
+   "dep": "acc",
+   "name": "كارطة البنات",
+   "cat": "باكات",
+   "price": 200,
+   "was": null,
+   "desc": "في كارطة وحدة: 4 كرابات نجوم صغار، زوج شوشوات بالورد والفواكه، ومساك فيونكة كبير. السومة للكارطة كاملة. تصاور الطفلة للتوضيح برك.",
+   "colors": [
+    "برتقالي وأخضر",
+    "أصفر وأزرق",
+    "وردي وأحمر",
+    "أخضر وموف"
+   ],
+   "stock": {
+    "مقاس واحد": null
+   },
+   "img": [
+    "/img/d-mix-1.webp",
+    "/img/d-mix-2.webp",
+    "/img/d-mix-3.webp",
+    "/img/d-mix-4.webp",
+    "/img/d-mix-girl.webp"
+   ],
+   "hide": false,
+   "cimg": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "claw-cherry",
+   "dep": "acc",
+   "name": "كراب حب الملوك مع فيونكات",
+   "cat": "مشابك",
+   "price": 300,
+   "was": null,
+   "desc": "4 قطع في كارطة: زوج كرابات بحب الملوك، وزوج فيونكات قطيفة. السومة للكارطة كاملة. تصاور الطفلة للتوضيح برك.",
+   "colors": [
+    "أحمر"
+   ],
+   "stock": {
+    "مقاس واحد": null
+   },
+   "img": [
+    "/img/d-cherry.webp",
+    "/img/d-cherry-girl.webp",
+    "/img/d-cherry-b.webp"
+   ],
+   "hide": false,
+   "cimg": [
+    0
+   ]
+  },
+  {
+   "id": "clip-bunny",
+   "dep": "acc",
+   "name": "طقم 3 مساكات الأرنب",
+   "cat": "مشابك",
+   "price": 200,
+   "was": null,
+   "desc": "3 قطع قطيفة: زوج أرانب بفيونكة ونجمة تلمع، ومساك طويل. السومة للطقم كامل. تصاور الطفلة للتوضيح برك.",
+   "colors": [
+    "بني",
+    "أبيض",
+    "أسود",
+    "وردي",
+    "رمادي"
+   ],
+   "stock": {
+    "مقاس واحد": null
+   },
+   "img": [
+    "/img/d-bunny-brown.webp",
+    "/img/d-bunny-white.webp",
+    "/img/d-bunny-black.webp",
+    "/img/d-bunny-pink.webp",
+    "/img/d-bunny-grey.webp",
+    "/img/d-bunny-girl.webp",
+    "/img/d-bunny-all.webp"
+   ],
+   "hide": false,
+   "cimg": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "trio",
+   "dep": "shosho",
+   "name": "طقم 3 شوشوات",
+   "cat": "باكات",
+   "price": 200,
+   "was": null,
+   "desc": "3 حبات من نفس اللون: شوشو قماش بكرة، شوشو حلزوني، وشوشو سادة. السومة للطقم كامل. تصاور الطفلة للتوضيح برك.",
+   "colors": [
+    "أسود",
+    "بني",
+    "كريمي",
+    "بيج"
+   ],
+   "stock": {
+    "مقاس واحد": null
+   },
+   "img": [
+    "/img/d-trio-black.webp",
+    "/img/d-trio-brown.webp",
+    "/img/d-trio-cream.webp",
+    "/img/d-trio-beige.webp",
+    "/img/d-trio-girl-black.webp",
+    "/img/d-trio-girl-brown.webp",
+    "/img/d-trio-girl-cream.webp",
+    "/img/d-trio-girl-beige.webp",
+    "/img/d-trio-all.webp"
+   ],
+   "hide": false,
+   "cimg": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "clips-10",
+   "dep": "acc",
+   "name": "كارطة 10 مساكات بنية",
+   "cat": "مشابك",
+   "price": 600,
+   "was": null,
+   "desc": "مساكات مخلطين في كارطة وحدة: فرو، كروشي، دبدوب، ورود وسادة. السومة للكارطة كاملة. تصاور الطفلة للتوضيح برك.",
+   "colors": [
+    "بني وبيج"
+   ],
+   "stock": {
+    "مقاس واحد": null
+   },
+   "img": [
+    "/img/d-ten.webp",
+    "/img/d-ten-girl.webp"
+   ],
+   "hide": false,
+   "cimg": [
+    0
+   ]
+  },
+  {
    "id": "satin",
    "dep": "shosho",
    "name": "شوشو ساتان",
