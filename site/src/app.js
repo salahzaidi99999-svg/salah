@@ -313,3 +313,5 @@ async function enter(){const m=await api('GET','/me');can=m.ok;mail=m.mail||'';d
  art={publish:async(_,d)=>{d.rev=(await api('PUT','/site',{rev:D.rev,data:d})).rev}};assets={upload:b=>api('POST','/img',b)};db={doc:p=>doc(p.split('/')[1]),collection:()=>({doc:()=>doc(id())})};
  if(isM()||location.hash.startsWith('#setup'))route();await pull().catch(e=>{Oerr=e.message;if(ADM)olist()});clearInterval(pt);pt=setInterval(()=>{if(can&&!document.hidden)pull().catch(()=>{})},25000)}
 if(own()||/^#(manage|orders|setup)/.test(location.hash))enter().catch(()=>{can=false;nav();if(isM())manage()});else{can=false;nav()}
+// a picture that fails once (weak network, shop being updated) is asked for again, twice at most
+document.addEventListener('error',e=>{const i=e.target;if(i.tagName!=='IMG'||!i.src.includes('/img/'))return;const n=+(i.dataset.r||0);if(n>1)return;i.dataset.r=n+1;setTimeout(()=>{i.src=i.src.split('?')[0]+'?r='+(n+1)},1500*(n+1))},true);
