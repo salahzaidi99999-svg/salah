@@ -105,6 +105,40 @@
    ]
   },
   {
+   "id": "clip-lace",
+   "dep": "acc",
+   "name": "طقم 3 مساكات فرو بالفراشة والدونتيل",
+   "cat": "مشابك",
+   "price": 500,
+   "was": null,
+   "desc": "3 قطع في كارطة: فيونكة فرو كبيرة بالدونتيل، وزوج مساكات فرو صغار. على كل قطعة فراشة كاروهات بلؤلؤ. هدية شابة وللمناسبات. السومة للطقم كامل. تصاور الطفلة للتوضيح برك.",
+   "colors": [
+    "بني",
+    "بيج",
+    "أبيض",
+    "بيج بفراشة حمرا"
+   ],
+   "stock": {
+    "مقاس واحد": null
+   },
+   "img": [
+    "/img/lace-brown.webp",
+    "/img/lace-beige.webp",
+    "/img/lace-white.webp",
+    "/img/lace-red.webp",
+    "/img/lace-girl-brown.webp",
+    "/img/lace-girl-beige.webp",
+    "/img/lace-girl-white.webp"
+   ],
+   "hide": false,
+   "cimg": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
    "id": "clip-jean",
    "dep": "acc",
    "name": "زوج مساكات جينز باللؤلؤ",
