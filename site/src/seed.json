@@ -59,7 +59,7 @@
     "مقاس واحد": null
    },
    "img": [
-    "/img/q-fur-fruit-m.webp"
+    "/img/r-fur-fruit-m.webp"
    ],
    "hide": false,
    "cimg": [
@@ -161,11 +161,11 @@
     "مقاس واحد": null
    },
    "img": [
-    "/img/q-clip-lace-m.webp",
-    "/img/q-clip-lace-br.webp",
-    "/img/q-clip-lace-be.webp",
-    "/img/q-clip-lace-wh.webp",
-    "/img/q-clip-lace-rd.webp"
+    "/img/r-clip-lace-m.webp",
+    "/img/r-clip-lace-br.webp",
+    "/img/r-clip-lace-be.webp",
+    "/img/r-clip-lace-wh.webp",
+    "/img/r-clip-lace-rd.webp"
    ],
    "hide": false,
    "cimg": [
@@ -307,9 +307,9 @@
    },
    "img": [
     "/img/q-clip-bow-m.webp",
-    "/img/q-clip-bow-rd.webp",
+    "/img/r-clip-bow-rd.webp",
     "/img/q-clip-bow-pk.webp",
-    "/img/q-clip-bow-cr.webp",
+    "/img/r-clip-bow-cr.webp",
     "/img/q-clip-bow-bg.webp"
    ],
    "hide": false,
@@ -338,7 +338,7 @@
     "أزرق ووردي",
     "أزرق وأحمر",
     "أحمر وأصفر",
-    "موف"
+    "أزرق وأصفر"
    ],
    "stock": {
     "مقاس واحد": null
@@ -372,7 +372,7 @@
    "colors": [
     "بيج",
     "أزرق غامق",
-    "وردي",
+    "مرجاني",
     "أسود",
     "أبيض",
     "أحمر"
@@ -414,7 +414,7 @@
     "وردي",
     "أزرق",
     "أصفر",
-    "موف"
+    "وردي فاتح"
    ],
    "stock": {
     "مقاس واحد": null
@@ -546,10 +546,10 @@
     "مقاس واحد": null
    },
    "img": [
-    "/img/q-bow-satin-m.webp",
+    "/img/r-bow-satin-m.webp",
     "/img/q-bow-satin-rd.webp",
     "/img/q-bow-satin-cr.webp",
-    "/img/q-bow-satin-br.webp"
+    "/img/r-bow-satin-br.webp"
    ],
    "hide": false,
    "cimg": [
@@ -582,8 +582,8 @@
    },
    "img": [
     "/img/q-band-heart-m.webp",
-    "/img/q-band-heart-bg.webp",
-    "/img/q-band-heart-wh.webp"
+    "/img/r-band-heart-bg.webp",
+    "/img/r-band-heart-wh.webp"
    ],
    "hide": false,
    "cimg": [
@@ -605,7 +605,7 @@
    "desc": "مشطة ومعاها مراية بودنين صغار، وقلب مقصوص في اليد. خفاف ويدخلو في الصاك. السومة للزوج: مشطة ومراية.",
    "colors": [
     "موف",
-    "أزرق",
+    "أزرق بنفسجي",
     "وردي",
     "شفاف"
    ],
@@ -627,7 +627,7 @@
     "/img/p-comb-mirror-s0.webp",
     "/img/p-comb-mirror-s1.webp",
     "/img/p-comb-mirror-s2.webp",
-    "/img/p-comb-mirror-s3.webp"
+    "/img/r-comb-mirror-s3.webp"
    ]
   },
   {
@@ -673,16 +673,16 @@
    "was": null,
    "desc": "فيونكتين صغار بقماش شفاف يلمع. الموديل يجي سادة ولا بحجرة في الوسط، حسب الموجود. السومة للزوج.",
    "colors": [
-    "أبيض",
-    "كريمي"
+    "فضي",
+    "ذهبي فاتح"
    ],
    "stock": {
     "مقاس واحد": null
    },
    "img": [
-    "/img/q-bow-glitter-m.webp",
-    "/img/q-bow-glitter-wh.webp",
-    "/img/q-bow-glitter-cr.webp"
+    "/img/r-bow-glitter-m.webp",
+    "/img/r-bow-glitter-wh.webp",
+    "/img/r-bow-glitter-cr.webp"
    ],
    "hide": false,
    "cimg": [
@@ -807,7 +807,7 @@
     0
    ],
    "cthumb": [
-    "/img/p-stars-10-s0.webp"
+    "/img/r-stars-10-s0.webp"
    ]
   },
   {
@@ -990,7 +990,7 @@
    "desc": "جوارب خشان ودافيين للبرد. مقاس 36-41. السومة للزوج.",
    "colors": [
     "كريمي",
-    "بيج",
+    "بيج رمادي",
     "رمادي",
     "أسود"
    ],
@@ -1050,7 +1050,7 @@
     "/img/p-sock-bear-s1.webp",
     "/img/p-sock-bear-s2.webp",
     "/img/p-sock-bear-s3.webp",
-    "/img/p-sock-bear-s4.webp"
+    "/img/r-sock-bear-s4.webp"
    ]
   },
   {
