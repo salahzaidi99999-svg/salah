@@ -148,5 +148,6 @@ header.top{background:#fff;color:var(--ink);box-shadow:0 1px 0 var(--line)}.top 
 .ship.blk2{gap:0;border-block:1px solid #f4e6ed}.ship.blk2 li{padding:11px 0}.ship.blk2 li+li{border-top:1px solid #f4e6ed}.ship.blk2 span{color:var(--mute)}.ship.blk2 b{display:block;color:var(--ink);font-size:15px}
 .det h2{font-size:19px}.det dl{margin:0;display:grid;font-size:14px}.det dl div{display:grid;grid-template-columns:120px 1fr;gap:10px;padding:9px 0;border-top:1px solid #f4e6ed}.det dt{color:var(--mute)}.det dd{margin:0;font-weight:600}
 @media(max-width:700px){.pp #nav2,.pp #strip{display:none!important}.pp #page{background:var(--page)}.pd{width:100%;margin:0;padding:0;border-radius:0;gap:0;background:none}.pd .gal{border-radius:0}.pd .th{background:#fff;margin:0;padding:10px 12px}.th button{flex-basis:56px;height:56px}.pd .info{gap:8px}.blk2,.pd .order{background:#fff;padding:14px 16px;border-radius:0}.ship.blk2{border:0;padding-block:4px}.dbtn{display:none}.bar{padding:8px 12px calc(8px + env(safe-area-inset-bottom,0px))}.bar .btn{border-radius:99px}}
-/* phones: the colour pictures already work as thumbnails */
+/* phones: the colour pictures already work as thumbnails; the full view reads better on black */
 @media (max-width:700px){.th{display:none}}
+#zoom,#zoom .zs>*{background:#111}
