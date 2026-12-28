@@ -142,8 +142,8 @@ async function trackAll(env, n = 20) {
     await trackOne(env, cfg, r);
     ok++;
   } catch (e) {
-    if (!e.sure || e.code === "slow") break;
     await env.DB.prepare("UPDATE orders SET chk=? WHERE id=?").bind(Date.now(), r.id).run();
+    if (!e.sure || e.code === "slow") break;
   }
   return ok;
 }
@@ -684,7 +684,7 @@ async function page(env, u, pid) {
   const s = data.store, t = p ? p.name + " | " + s.name : s.mt || s.name, ds = p ? p.desc : s.md || s.about, im = (p || data.products.find((x) => x.id === s.hero) || data.products[0])?.img?.[0], og = im ? new URL(im, u.origin).href : "";
   const { adm, ...pub } = data, js = JSON.stringify({ ...pub, store: { ...s, ...adm?.codes?.some((c) => c.on !== false && !(c.end && c.end < day())) && { hc: 1 } }, srv: true, rev }).replace(/</g, "\\u003c");
   return new Response(`<!DOCTYPE html>
-<html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>${esc(t)}</title>${data.products.some((x) => x.demo) ? '<meta name="robots" content="noindex">' : ""}<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="${esc(ds)}"><meta property="og:title" content="${esc(t)}"><meta property="og:description" content="${esc(ds)}"><meta property="og:type" content="website"><meta property="og:url" content="${esc(u.origin + u.pathname)}">${og ? `<meta property="og:image" content="${esc(og)}">` : ""}<meta name="theme-color" content="#d40f6b">${s.gv ? `<meta name="google-site-verification" content="${esc(s.gv)}">` : ""}
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>${esc(t)}</title>${data.products.some((x) => x.demo) ? '<meta name="robots" content="noindex">' : ""}<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="${esc(ds)}"><meta property="og:title" content="${esc(t)}"><meta property="og:description" content="${esc(ds)}"><meta property="og:type" content="website"><meta property="og:url" content="${esc(u.origin + u.pathname)}">${og ? `<meta property="og:image" content="${esc(og)}">` : ""}<meta name="theme-color" content="#7c0f2b">${s.gv ? `<meta name="google-site-verification" content="${esc(s.gv)}">` : ""}
 <link rel="icon" href="/icon.svg"><link rel="manifest" href="/app.webmanifest"><link rel="apple-touch-icon" href="/icon-192.png"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="${esc(FONT)}"><style id="css">${css}</style></head><body><div id="site">${bodyHtml}</div>
 <script type="application/json" id="data">${js}<\/script><script id="app" src="/app.js?v=${V}"><\/script></body></html>`, { headers: { "content-type": "text/html; charset=utf-8", "cache-control": "no-cache", "content-security-policy": CSP, "x-content-type-options": "nosniff", "referrer-policy": "strict-origin-when-cross-origin", "strict-transport-security": "max-age=31536000" } });
 }
@@ -706,7 +706,7 @@ export default {
       if (u.pathname.startsWith("/img/") && !/^\/img\/u/.test(u.pathname)) return new Response("not found", { status: 404, headers: { "cache-control": "no-store" } });
       if (u.pathname === "/app.webmanifest") {
         const s = (await site(env)).data.store;
-        return new Response(JSON.stringify({ name: s.name, short_name: s.name, description: s.about, lang: "ar", dir: "rtl", start_url: "/", display: "standalone", background_color: "#ffffff", theme_color: "#d40f6b", icons: [192, 512].map((n) => ({ src: `/icon-${n}.png`, sizes: `${n}x${n}`, type: "image/png", purpose: "any" })) }), { headers: { "content-type": "application/manifest+json; charset=utf-8", "cache-control": "public, max-age=3600" } });
+        return new Response(JSON.stringify({ name: s.name, short_name: s.name, description: s.about, lang: "ar", dir: "rtl", start_url: "/", display: "standalone", background_color: "#ffffff", theme_color: "#7c0f2b", icons: [192, 512].map((n) => ({ src: `/icon-${n}.png`, sizes: `${n}x${n}`, type: "image/png", purpose: "any" })) }), { headers: { "content-type": "application/manifest+json; charset=utf-8", "cache-control": "public, max-age=3600" } });
       }
       const m = u.pathname.match(/^\/p\/([\w-]{1,40})$/);
       if (u.pathname === "/" || m) return await page(env, u, m?.[1]);
