@@ -48,7 +48,7 @@
    "cat": "فرو",
    "price": 150,
    "was": null,
-   "desc": "فرو رطب وعليه حبات فواكه وفيونكات. اختاري الشكل اللي يعجبك. السومة للحبة.",
+   "desc": "فرو رطب وعليه حبات فواكه وفيونكات. اختاري الشكل اللي يعجبك. السومة للحبة. تصاور الطفلة للتوضيح برك.",
    "colors": [
     "أصفر بالموز",
     "موف بالتفاح",
@@ -63,6 +63,10 @@
     "/img/fur-apple.webp",
     "/img/fur-berry.webp",
     "/img/fur-bow.webp",
+    "/img/fur-girl-banana.webp",
+    "/img/fur-girl-apple.webp",
+    "/img/fur-girl-berry.webp",
+    "/img/fur-girl-bow.webp",
     "/img/fur-fruit.webp"
    ],
    "hide": false,
