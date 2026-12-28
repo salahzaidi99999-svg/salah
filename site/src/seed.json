@@ -78,6 +78,68 @@
    ]
   },
   {
+   "id": "clip-jean",
+   "dep": "acc",
+   "name": "زوج مساكات جينز باللؤلؤ",
+   "cat": "مشابك",
+   "price": 300,
+   "was": null,
+   "desc": "مساكين بقماش الجينز، عليهم وردة ولؤلؤ وحجر يلمع. السومة للزوج. تصاور الطفلة للتوضيح برك.",
+   "colors": [
+    "جينز فاتح",
+    "جينز أزرق مخدوم",
+    "جينز أزرق سادة",
+    "جينز أسود"
+   ],
+   "stock": {
+    "مقاس واحد": null
+   },
+   "img": [
+    "/img/jean-light.webp",
+    "/img/jean-blue.webp",
+    "/img/jean-navy.webp",
+    "/img/jean-black.webp",
+    "/img/jean-girl-light.webp",
+    "/img/jean-girl-blue.webp",
+    "/img/jean-girl-navy.webp",
+    "/img/jean-girl-black.webp"
+   ],
+   "hide": false,
+   "cimg": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "clip-flower",
+   "dep": "acc",
+   "name": "زوج مساكات بالوردة واللؤلؤة",
+   "cat": "مشابك",
+   "price": 250,
+   "was": null,
+   "desc": "مساكين بقماش كاروهات، في الوسط وردة بلؤلؤة. يجو مع كل لبسة. السومة للزوج. تصاور الطفلة للتوضيح برك.",
+   "colors": [
+    "أسود وأبيض",
+    "بيج"
+   ],
+   "stock": {
+    "مقاس واحد": null
+   },
+   "img": [
+    "/img/flower-black.webp",
+    "/img/flower-beige.webp",
+    "/img/flower-girl-black.webp",
+    "/img/flower-girl-beige.webp"
+   ],
+   "hide": false,
+   "cimg": [
+    0,
+    1
+   ]
+  },
+  {
    "id": "clip-heart",
    "dep": "acc",
    "name": "زوج مساكات فرو بالقلب",
