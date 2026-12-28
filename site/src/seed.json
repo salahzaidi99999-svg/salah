@@ -1,9 +1,9 @@
 {
  "store": {
   "name": "shosho dz",
-  "title": "شوشوات وإكسسوارات للبنات",
+  "title": "شوشوات، إكسسوارات وجوارب للبنات",
   "sub": "خيري اللون اللي يعجبك، اطلبي من الموقع في دقيقة، وتخلّصي كي توصلك.",
-  "about": "متجر جزائري لشوشوات الشعر والإكسسوارات للبنات.",
+  "about": "متجر جزائري لشوشوات الشعر، الإكسسوارات والجوارب للبنات.",
   "wa": "0791563951",
   "phone": "0773824066",
   "addr": "",
@@ -37,7 +37,7 @@
    "id": "socks",
    "name": "جوارب",
    "title": "جوارب البنات",
-   "img": "/img/dep-socks.webp"
+   "img": "/img/dep2-socks.webp"
   }
  ],
  "products": [
@@ -892,6 +892,175 @@
    "hide": false,
    "cimg": [
     0
+   ]
+  },
+  {
+   "id": "sock-thick",
+   "dep": "socks",
+   "name": "جوارب خشان للشتا",
+   "cat": "شتوية",
+   "price": 300,
+   "was": null,
+   "desc": "جوارب خشان ودافيين للبرد. مقاس 36-41. السومة للزوج.",
+   "colors": [
+    "كريمي",
+    "بيج",
+    "رمادي",
+    "أسود"
+   ],
+   "stock": {
+    "36-41": null
+   },
+   "img": [
+    "/img/d-thick-cream.webp",
+    "/img/d-thick-beige.webp",
+    "/img/d-thick-grey.webp",
+    "/img/d-thick-black.webp",
+    "/img/d-thick-all.webp"
+   ],
+   "hide": false,
+   "cimg": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "sock-bear",
+   "dep": "socks",
+   "name": "جوارب بالدبدوب",
+   "cat": "شتوية",
+   "price": 200,
+   "was": null,
+   "desc": "جوارب عليهم دبدوب، والحاشية الفوقانية منفوشة ورطبة. مقاس 36-41. السومة للزوج.",
+   "colors": [
+    "بني بحاشية صفرا",
+    "بيج بحاشية بيضا",
+    "وردي بحاشية بوردو",
+    "أسود بحاشية بيج",
+    "بني بحاشية رمادية"
+   ],
+   "stock": {
+    "36-41": null
+   },
+   "img": [
+    "/img/d-bear-brown.webp",
+    "/img/d-bear-beige.webp",
+    "/img/d-bear-pink.webp",
+    "/img/d-bear-black.webp",
+    "/img/d-bear-choco.webp",
+    "/img/d-bear-all.webp"
+   ],
+   "hide": false,
+   "cimg": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "sock-line",
+   "dep": "socks",
+   "name": "جوارب قصار مخططين",
+   "cat": "قصار",
+   "price": 180,
+   "was": null,
+   "desc": "جوارب قصار مخططين، والكعب والحاشية بلون آخر. السومة للزوج. المقاس نأكدوه معاك في التيليفون.",
+   "colors": [
+    "بيج ووردي",
+    "أسود ورمادي",
+    "وردي وموف",
+    "موف وأصفر",
+    "رمادي وأزرق"
+   ],
+   "stock": {
+    "مقاس واحد": null
+   },
+   "img": [
+    "/img/d-line-beige.webp",
+    "/img/d-line-black.webp",
+    "/img/d-line-pink.webp",
+    "/img/d-line-lilac.webp",
+    "/img/d-line-grey.webp",
+    "/img/d-line-all.webp"
+   ],
+   "hide": false,
+   "cimg": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "sock-kid",
+   "dep": "socks",
+   "name": "جوارب أطفال قصار",
+   "cat": "أطفال",
+   "price": 180,
+   "was": null,
+   "desc": "جوارب قصار للأطفال، 80% قطن، عليهم رسمة صغيرة. السومة للزوج. المقاس نأكدوه معاك في التيليفون.",
+   "colors": [
+    "أبيض مخطط",
+    "ليلا",
+    "بني",
+    "رمادي",
+    "أسود"
+   ],
+   "stock": {
+    "مقاس واحد": null
+   },
+   "img": [
+    "/img/d-kid-white.webp",
+    "/img/d-kid-lilac.webp",
+    "/img/d-kid-brown.webp",
+    "/img/d-kid-grey.webp",
+    "/img/d-kid-black.webp",
+    "/img/d-kid-all.webp"
+   ],
+   "hide": false,
+   "cimg": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "sock-baby",
+   "dep": "socks",
+   "name": "جوارب صغار Baby",
+   "cat": "أطفال",
+   "price": 150,
+   "was": null,
+   "desc": "جوارب للأطفال الصغار برسمات ملوّنة. مقاس 2-4. السومة للزوج.",
+   "colors": [
+    "رمادي",
+    "وردي",
+    "فوشي",
+    "أبيض"
+   ],
+   "stock": {
+    "2-4": null
+   },
+   "img": [
+    "/img/d-baby-grey.webp",
+    "/img/d-baby-pink.webp",
+    "/img/d-baby-fuchsia.webp",
+    "/img/d-baby-white.webp",
+    "/img/d-baby-all.webp"
+   ],
+   "hide": false,
+   "cimg": [
+    0,
+    1,
+    2,
+    3
    ]
   }
  ],
