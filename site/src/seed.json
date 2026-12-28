@@ -78,6 +78,33 @@
    ]
   },
   {
+   "id": "bondo-100",
+   "dep": "shosho",
+   "name": "باك 100 بوندو ملوّن",
+   "cat": "باكات",
+   "price": 1000,
+   "was": null,
+   "desc": "100 حبة بوندو طري بألوان مخلطة في باك واحد، يعني 10 دج للحبة. لكل يوم، للمدرسة وللخوات. تصاور الطفلة للتوضيح برك.",
+   "colors": [
+    "ألوان فاتحة",
+    "ألوان فاقعة"
+   ],
+   "stock": {
+    "مقاس واحد": null
+   },
+   "img": [
+    "/img/bondo-pastel.webp",
+    "/img/bondo-neon.webp",
+    "/img/bondo-girl-pastel.webp",
+    "/img/bondo-girl-neon.webp"
+   ],
+   "hide": false,
+   "cimg": [
+    0,
+    1
+   ]
+  },
+  {
    "id": "clip-jean",
    "dep": "acc",
    "name": "زوج مساكات جينز باللؤلؤ",
