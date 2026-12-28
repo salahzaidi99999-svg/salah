@@ -306,6 +306,78 @@
    ]
   },
   {
+   "id": "clip-star",
+   "dep": "acc",
+   "name": "زوج مساكات نجمة تلمع",
+   "cat": "مشابك",
+   "price": 150,
+   "was": null,
+   "desc": "نجمتين يلمعو بألوان مخططة، وفوق كل وحدة فيونكة بالحجر. السومة للزوج. تصويرة الطفلة للتوضيح برك.",
+   "colors": [
+    "أزرق ووردي",
+    "أزرق وأحمر",
+    "أحمر وأصفر",
+    "موف"
+   ],
+   "stock": {
+    "مقاس واحد": null
+   },
+   "img": [
+    "/img/star-blue.webp",
+    "/img/star-navy.webp",
+    "/img/star-red.webp",
+    "/img/star-lilac.webp",
+    "/img/star-girl.webp",
+    "/img/star-all.webp"
+   ],
+   "hide": false,
+   "cimg": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "clip-puff",
+   "dep": "acc",
+   "name": "مساك فرو رطب",
+   "cat": "مشابك",
+   "price": 100,
+   "was": null,
+   "desc": "مساك صغير مغطي بالفرو الرطب، خفيف على شعر البنات الصغار. السومة للحبة. تصويرة الطفلة للتوضيح برك.",
+   "colors": [
+    "بيج",
+    "أزرق غامق",
+    "وردي",
+    "أسود",
+    "أبيض",
+    "أحمر"
+   ],
+   "stock": {
+    "مقاس واحد": null
+   },
+   "img": [
+    "/img/puff-beige.webp",
+    "/img/puff-navy.webp",
+    "/img/puff-pink.webp",
+    "/img/puff-black.webp",
+    "/img/puff-white.webp",
+    "/img/puff-red.webp",
+    "/img/puff-girl-beige.webp",
+    "/img/puff-all.webp"
+   ],
+   "hide": false,
+   "cimg": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
    "id": "brush-mirror",
    "dep": "acc",
    "name": "مشطة بالمراية",
