@@ -3,7 +3,9 @@ import { readFileSync as rd, writeFileSync, readdirSync } from "node:fs";
 import { createHash } from "node:crypto";
 import { transformSync } from "esbuild";
 const h = (b) => createHash("sha256").update(b).digest("hex").slice(0, 12), S = new URL("./src/", import.meta.url), I = new URL("../img/", import.meta.url);
-const imgs = readdirSync(I).filter((f) => f.endsWith(".webp")).sort();
+// only pictures the catalogue uses go into the worker, so it stays small
+const used = rd(new URL("seed.json", S), "utf8");
+const imgs = readdirSync(I).filter((f) => f.endsWith(".webp") && used.includes(`/img/${f}"`)).sort();
 // app.js holds the shop, adm.js the owner's platform (with its css). Both go through esbuild so older phones can read them;
 // top-level names stay as they are, because adm.js uses the ones of app.js.
 const js = (src) => transformSync(src, { target: "es2019", charset: "utf8", minifyWhitespace: true, minifySyntax: false }).code;
