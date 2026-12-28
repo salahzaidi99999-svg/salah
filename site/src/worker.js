@@ -703,6 +703,7 @@ export default {
         const h = { "content-type": f[1], "cache-control": u.searchParams.has("v") ? u.searchParams.get("v") === V ? "public, max-age=31536000, immutable" : "no-store" : "public, max-age=604800", etag: `"${f[2]}"`, "x-content-type-options": "nosniff" };
         return (q.headers.get("if-none-match") || "").includes(f[2]) ? new Response(null, { status: 304, headers: h }) : new Response(f[0], { headers: h });
       }
+      if (u.pathname.startsWith("/img/") && !/^\/img\/u/.test(u.pathname)) return new Response("not found", { status: 404, headers: { "cache-control": "no-store" } });
       if (u.pathname === "/app.webmanifest") {
         const s = (await site(env)).data.store;
         return new Response(JSON.stringify({ name: s.name, short_name: s.name, description: s.about, lang: "ar", dir: "rtl", start_url: "/", display: "standalone", background_color: "#ffffff", theme_color: "#d40f6b", icons: [192, 512].map((n) => ({ src: `/icon-${n}.png`, sizes: `${n}x${n}`, type: "image/png", purpose: "any" })) }), { headers: { "content-type": "application/manifest+json; charset=utf-8", "cache-control": "public, max-age=3600" } });
