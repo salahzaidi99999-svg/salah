@@ -59,7 +59,70 @@
     "مقاس واحد": null
    },
    "img": [
+    "/img/fur-banana.webp",
+    "/img/fur-apple.webp",
+    "/img/fur-berry.webp",
+    "/img/fur-bow.webp",
     "/img/fur-fruit.webp"
+   ],
+   "hide": false,
+   "cimg": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "brush-mirror",
+   "dep": "acc",
+   "name": "مشطة بالمراية",
+   "cat": "مشطات",
+   "price": 400,
+   "was": null,
+   "desc": "مشطة من جهة ومراية من الجهة الأخرى، بودنين صغار وقلب في اليد. خفيفة وتدخل في الصاك. السومة للوحدة.",
+   "colors": [
+    "وردي",
+    "أزرق",
+    "أصفر",
+    "موف"
+   ],
+   "stock": {
+    "مقاس واحد": null
+   },
+   "img": [
+    "/img/brush-pink.webp",
+    "/img/brush-blue.webp",
+    "/img/brush-yellow.webp",
+    "/img/brush-lilac.webp",
+    "/img/brush-all.webp"
+   ],
+   "hide": false,
+   "cimg": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "clips-red",
+   "dep": "acc",
+   "name": "كارطة 4 مساكات حمرا وبيضا",
+   "cat": "مشابك",
+   "price": 300,
+   "was": null,
+   "desc": "4 مساكات في كارطة وحدة: مساك بفيونكة، مساك مموّج منقّط، وزوج مساكات قماش بيض بالوردة. السومة للكارطة كاملة.",
+   "colors": [
+    "أحمر وأبيض"
+   ],
+   "stock": {
+    "مقاس واحد": null
+   },
+   "img": [
+    "/img/clips-red.webp",
+    "/img/clips-red-a.webp",
+    "/img/clips-red-b.webp"
    ],
    "hide": false
   },
@@ -81,9 +144,19 @@
     "مقاس واحد": null
    },
    "img": [
-    "/img/ring-kids.webp"
+    "/img/ring-kids.webp",
+    "/img/ring-animals.webp",
+    "/img/ring-sweets.webp",
+    "/img/ring-flowers.webp",
+    "/img/ring-dolls.webp"
    ],
-   "hide": false
+   "hide": false,
+   "cimg": [
+    1,
+    2,
+    3,
+    4
+   ]
   },
   {
    "id": "satin",
