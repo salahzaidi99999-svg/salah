@@ -18,26 +18,26 @@
   "tt": "",
   "hero": "bow-satin",
   "dz": true,
-  "img": "/img/hero2.webp"
+  "img": "/img/p-home-hero.webp"
  },
  "deps": [
   {
    "id": "shosho",
    "name": "شوشوات",
    "title": "شوشوات الشعر",
-   "img": "/img/dep2-shosho.webp"
+   "img": "/img/p-home-shosho.webp"
   },
   {
    "id": "acc",
    "name": "إكسسوارات",
    "title": "إكسسوارات الشعر",
-   "img": "/img/dep2-acc.webp"
+   "img": "/img/p-home-acc.webp"
   },
   {
    "id": "socks",
    "name": "جوارب",
    "title": "جوارب البنات",
-   "img": "/img/dep2-socks.webp"
+   "img": "/img/p-home-socks.webp"
   }
  ],
  "products": [
@@ -48,7 +48,7 @@
    "cat": "فرو",
    "price": 150,
    "was": null,
-   "desc": "فرو رطب وعليه حبات فواكه وفيونكات. اختاري الشكل اللي يعجبك. السومة للحبة. تصاور البنات للتوضيح برك.",
+   "desc": "فرو رطب وعليه حبات فواكه وفيونكات. اختاري الشكل اللي يعجبك. السومة للحبة.",
    "colors": [
     "أصفر بالموز",
     "موف بالتفاح",
@@ -59,22 +59,20 @@
     "مقاس واحد": null
    },
    "img": [
-    "/img/s-fur-banana.webp",
-    "/img/s-fur-apple.webp",
-    "/img/s-fur-berry.webp",
-    "/img/s-fur-bow.webp",
-    "/img/s-fur-girl-banana.webp",
-    "/img/s-fur-girl-apple.webp",
-    "/img/s-fur-girl-berry.webp",
-    "/img/s-fur-girl-bow.webp",
-    "/img/fur-fruit.webp"
+    "/img/p-fur-fruit-m.webp"
    ],
    "hide": false,
    "cimg": [
     0,
-    1,
-    2,
-    3
+    0,
+    0,
+    0
+   ],
+   "cthumb": [
+    "/img/p-fur-fruit-s0.webp",
+    "/img/p-fur-fruit-s1.webp",
+    "/img/p-fur-fruit-s2.webp",
+    "/img/p-fur-fruit-s3.webp"
    ]
   },
   {
@@ -84,7 +82,7 @@
    "cat": "مشابك",
    "price": 500,
    "was": null,
-   "desc": "فيونكتين كاروهات منفوخين وحاشية دونتيل، وفي وسط كل وحدة دبدوب بقلب يلمع. هدية شابة للبنات. السومة للزوج. تصاور البنات للتوضيح برك.",
+   "desc": "فيونكتين كاروهات منفوخين وحاشية دونتيل، وفي وسط كل وحدة دبدوب بقلب يلمع. هدية شابة للبنات. السومة للزوج.",
    "colors": [
     "كريمي",
     "بيج",
@@ -95,22 +93,24 @@
     "مقاس واحد": null
    },
    "img": [
-    "/img/s-teddy-cream.webp",
-    "/img/s-teddy-tan.webp",
-    "/img/s-teddy-rust.webp",
-    "/img/s-teddy-dark.webp",
-    "/img/s-teddy-girl-cream.webp",
-    "/img/s-teddy-girl-tan.webp",
-    "/img/s-teddy-girl-rust.webp",
-    "/img/s-teddy-girl-dark.webp",
-    "/img/r-teddy.webp"
+    "/img/p-clip-teddy-m.webp",
+    "/img/p-clip-teddy-a.webp",
+    "/img/p-clip-teddy-b.webp",
+    "/img/p-clip-teddy-r.webp",
+    "/img/p-clip-teddy-d.webp"
    ],
    "hide": false,
    "cimg": [
-    0,
     1,
     2,
-    3
+    3,
+    4
+   ],
+   "cthumb": [
+    "/img/p-clip-teddy-s0.webp",
+    "/img/p-clip-teddy-s1.webp",
+    "/img/p-clip-teddy-s2.webp",
+    "/img/p-clip-teddy-s3.webp"
    ]
   },
   {
@@ -120,7 +120,7 @@
    "cat": "باكات",
    "price": 1000,
    "was": null,
-   "desc": "100 حبة بوندو طري بألوان مخلطة في باك واحد، يعني 10 دج للحبة. لكل يوم، للمدرسة وللخوات. تصاور البنات للتوضيح برك.",
+   "desc": "100 حبة بوندو طري بألوان مخلطة في باك واحد، يعني 10 دج للحبة. لكل يوم، للمدرسة وللخوات. تصويرة الشعر للتوضيح برك.",
    "colors": [
     "ألوان فاتحة",
     "ألوان فاقعة"
@@ -129,14 +129,18 @@
     "مقاس واحد": null
    },
    "img": [
-    "/img/s-bondo-pastel2.webp",
-    "/img/s-bondo-neon.webp",
-    "/img/bondo-girl-pastel.webp"
+    "/img/p-bondo-100-m.webp",
+    "/img/p-bondo-100-w.webp",
+    "/img/p-bondo-100-n.webp"
    ],
    "hide": false,
    "cimg": [
     0,
-    1
+    2
+   ],
+   "cthumb": [
+    "/img/p-bondo-100-s0.webp",
+    "/img/p-bondo-100-s1.webp"
    ]
   },
   {
@@ -146,7 +150,7 @@
    "cat": "مشابك",
    "price": 500,
    "was": null,
-   "desc": "3 قطع في كارطة: فيونكة فرو كبيرة بالدونتيل، وزوج مساكات فرو صغار. على كل قطعة فراشة كاروهات بلؤلؤ. هدية شابة وللمناسبات. السومة للطقم كامل. تصاور البنات للتوضيح برك.",
+   "desc": "3 قطع في كارطة: فيونكة فرو كبيرة بالدونتيل، وزوج مساكات فرو صغار. على كل قطعة فراشة كاروهات بلؤلؤ. هدية شابة وللمناسبات. السومة للطقم كامل.",
    "colors": [
     "بني",
     "بيج",
@@ -157,18 +161,24 @@
     "مقاس واحد": null
    },
    "img": [
-    "/img/s-lace-brown.webp",
-    "/img/s-lace-beige.webp",
-    "/img/s-lace-white.webp",
-    "/img/s-lace-red.webp",
-    "/img/s-lace-girl-white.webp"
+    "/img/p-clip-lace-m.webp",
+    "/img/p-clip-lace-br.webp",
+    "/img/p-clip-lace-be.webp",
+    "/img/p-clip-lace-wh.webp",
+    "/img/p-clip-lace-rd.webp"
    ],
    "hide": false,
    "cimg": [
-    0,
     1,
     2,
-    3
+    3,
+    4
+   ],
+   "cthumb": [
+    "/img/p-clip-lace-s0.webp",
+    "/img/p-clip-lace-s1.webp",
+    "/img/p-clip-lace-s2.webp",
+    "/img/p-clip-lace-s3.webp"
    ]
   },
   {
@@ -178,7 +188,7 @@
    "cat": "مشابك",
    "price": 300,
    "was": null,
-   "desc": "مساكين بقماش الجينز، عليهم وردة ولؤلؤ وحجر يلمع. السومة للزوج. تصاور البنات للتوضيح برك.",
+   "desc": "مساكين بقماش الجينز، عليهم وردة ولؤلؤ وحجر يلمع. السومة للزوج. تصويرة الشعر للتوضيح برك.",
    "colors": [
     "جينز فاتح",
     "جينز أزرق مخدوم",
@@ -189,21 +199,25 @@
     "مقاس واحد": null
    },
    "img": [
-    "/img/s-jean-light.webp",
-    "/img/s-jean-blue.webp",
-    "/img/s-jean-navy.webp",
-    "/img/s-jean-black.webp",
-    "/img/s-jean-girl-light.webp",
-    "/img/s-jean-girl-blue.webp",
-    "/img/s-jean-girl-navy.webp",
-    "/img/s-jean-girl-black.webp"
+    "/img/p-clip-jean-m.webp",
+    "/img/p-clip-jean-w.webp",
+    "/img/p-clip-jean-l.webp",
+    "/img/p-clip-jean-u.webp",
+    "/img/p-clip-jean-s.webp",
+    "/img/p-clip-jean-k.webp"
    ],
    "hide": false,
    "cimg": [
-    0,
-    1,
     2,
-    3
+    3,
+    4,
+    5
+   ],
+   "cthumb": [
+    "/img/p-clip-jean-s0.webp",
+    "/img/p-clip-jean-s1.webp",
+    "/img/p-clip-jean-s2.webp",
+    "/img/p-clip-jean-s3.webp"
    ]
   },
   {
@@ -213,7 +227,7 @@
    "cat": "مشابك",
    "price": 250,
    "was": null,
-   "desc": "مساكين بقماش كاروهات، في الوسط وردة بلؤلؤة. يجو مع كل لبسة. السومة للزوج. تصاور البنات للتوضيح برك.",
+   "desc": "مساكين بقماش كاروهات، في الوسط وردة بلؤلؤة. يجو مع كل لبسة. السومة للزوج.",
    "colors": [
     "أسود وأبيض",
     "بيج"
@@ -222,15 +236,18 @@
     "مقاس واحد": null
    },
    "img": [
-    "/img/s-flower-black.webp",
-    "/img/s-flower-beige.webp",
-    "/img/s-flower-girl-black.webp",
-    "/img/s-flower-girl-beige.webp"
+    "/img/p-clip-flower-k.webp",
+    "/img/p-clip-flower-b.webp",
+    "/img/p-clip-flower-m.webp"
    ],
    "hide": false,
    "cimg": [
     0,
     1
+   ],
+   "cthumb": [
+    "/img/p-clip-flower-s0.webp",
+    "/img/p-clip-flower-s1.webp"
    ]
   },
   {
@@ -240,7 +257,7 @@
    "cat": "مشابك",
    "price": 250,
    "was": null,
-   "desc": "مساكين فرو رطب، وعلى كل واحد قلب فضي بحجرة وردية. السومة للزوج. تصاور البنات للتوضيح برك.",
+   "desc": "مساكين فرو رطب، وعلى كل واحد قلب فضي بحجرة وردية. السومة للزوج.",
    "colors": [
     "وردي",
     "بني",
@@ -251,21 +268,24 @@
     "مقاس واحد": null
    },
    "img": [
-    "/img/s-heart-pink.webp",
-    "/img/s-heart-brown.webp",
-    "/img/s-heart-beige.webp",
-    "/img/s-heart-black.webp",
-    "/img/s-heart-girl-pink.webp",
-    "/img/s-heart-girl-brown.webp",
-    "/img/s-heart-girl-beige.webp",
-    "/img/s-heart-girl-black.webp"
+    "/img/p-clip-heart-m.webp",
+    "/img/p-clip-heart-br.webp",
+    "/img/p-clip-heart-pk.webp",
+    "/img/p-clip-heart-bg.webp",
+    "/img/p-clip-heart-bk.webp"
    ],
    "hide": false,
    "cimg": [
-    0,
-    1,
     2,
-    3
+    1,
+    3,
+    4
+   ],
+   "cthumb": [
+    "/img/p-clip-heart-s0.webp",
+    "/img/p-clip-heart-s1.webp",
+    "/img/p-clip-heart-s2.webp",
+    "/img/p-clip-heart-s3.webp"
    ]
   },
   {
@@ -275,7 +295,7 @@
    "cat": "مشابك",
    "price": 300,
    "was": null,
-   "desc": "فيونكتين كبار بقماش شفاف يلمع وحاشية مكشكشة، للمناسبات والأعراس. السومة للزوج. تصاور البنات للتوضيح برك.",
+   "desc": "فيونكتين كبار بقماش شفاف يلمع وحاشية مكشكشة، للمناسبات والأعراس. السومة للزوج.",
    "colors": [
     "أحمر",
     "وردي",
@@ -286,21 +306,24 @@
     "مقاس واحد": null
    },
    "img": [
-    "/img/s-bow2-red.webp",
-    "/img/s-bow2-pink.webp",
-    "/img/s-bow2-cream.webp",
-    "/img/s-bow2-beige.webp",
-    "/img/s-bow2-girl-red.webp",
-    "/img/s-bow2-girl-pink.webp",
-    "/img/s-bow2-girl-cream.webp",
-    "/img/s-bow2-girl-beige.webp"
+    "/img/p-clip-bow-m.webp",
+    "/img/p-clip-bow-rd.webp",
+    "/img/p-clip-bow-pk.webp",
+    "/img/p-clip-bow-cr.webp",
+    "/img/p-clip-bow-bg.webp"
    ],
    "hide": false,
    "cimg": [
-    0,
     1,
     2,
-    3
+    3,
+    4
+   ],
+   "cthumb": [
+    "/img/p-clip-bow-s0.webp",
+    "/img/p-clip-bow-s1.webp",
+    "/img/p-clip-bow-s2.webp",
+    "/img/p-clip-bow-s3.webp"
    ]
   },
   {
@@ -310,7 +333,7 @@
    "cat": "مشابك",
    "price": 150,
    "was": null,
-   "desc": "نجمتين يلمعو بألوان مخططة، وفوق كل وحدة فيونكة بالحجر. السومة للزوج. تصاور البنات للتوضيح برك.",
+   "desc": "نجمتين يلمعو بألوان مخططة، وفوق كل وحدة فيونكة بالحجر. السومة للزوج.",
    "colors": [
     "أزرق ووردي",
     "أزرق وأحمر",
@@ -321,19 +344,22 @@
     "مقاس واحد": null
    },
    "img": [
-    "/img/s-star-blue.webp",
-    "/img/s-star-navy.webp",
-    "/img/s-star-red.webp",
-    "/img/s-star-lilac.webp",
-    "/img/s-star-girl.webp",
-    "/img/r-star.webp"
+    "/img/p-clip-star-m.webp",
+    "/img/p-clip-star-a.webp",
+    "/img/p-clip-star-rb.webp"
    ],
    "hide": false,
    "cimg": [
-    0,
     1,
     2,
-    3
+    1,
+    0
+   ],
+   "cthumb": [
+    "/img/p-clip-star-s0.webp",
+    "/img/p-clip-star-s1.webp",
+    "/img/p-clip-star-s2.webp",
+    "/img/p-clip-star-s3.webp"
    ]
   },
   {
@@ -343,7 +369,7 @@
    "cat": "مشابك",
    "price": 100,
    "was": null,
-   "desc": "مساك صغير مغطي بالفرو الرطب، خفيف على شعر البنات الصغار. السومة للحبة. تصاور البنات للتوضيح برك.",
+   "desc": "مساك صغير مغطي بالفرو الرطب، خفيف على شعر البنات الصغار. السومة للحبة.",
    "colors": [
     "بيج",
     "أزرق غامق",
@@ -356,24 +382,28 @@
     "مقاس واحد": null
    },
    "img": [
-    "/img/s-puff-beige.webp",
-    "/img/s-puff-navy.webp",
-    "/img/s-puff-pink.webp",
-    "/img/s-puff-black.webp",
-    "/img/s-puff-white.webp",
-    "/img/s-puff-red.webp",
-    "/img/s-puff-girl-beige.webp",
-    "/img/s-puff-girl-red.webp",
-    "/img/r-puff.webp"
+    "/img/p-clip-puff-m.webp",
+    "/img/p-clip-puff-z.webp",
+    "/img/p-clip-puff-bg.webp",
+    "/img/p-clip-puff-nv.webp",
+    "/img/p-clip-puff-pk.webp"
    ],
    "hide": false,
    "cimg": [
-    0,
-    1,
     2,
     3,
     4,
-    5
+    0,
+    0,
+    0
+   ],
+   "cthumb": [
+    "/img/p-clip-puff-s0.webp",
+    "/img/p-clip-puff-s1.webp",
+    "/img/p-clip-puff-s2.webp",
+    "/img/p-clip-puff-s3.webp",
+    "/img/p-clip-puff-s4.webp",
+    "/img/p-clip-puff-s5.webp"
    ]
   },
   {
@@ -394,17 +424,24 @@
     "مقاس واحد": null
    },
    "img": [
-    "/img/s-brush-pink.webp",
-    "/img/s-brush-blue.webp",
-    "/img/s-brush-yellow.webp",
-    "/img/s-brush-lilac.webp"
+    "/img/p-brush-mirror-m.webp",
+    "/img/p-brush-mirror-pk.webp",
+    "/img/p-brush-mirror-bl.webp",
+    "/img/p-brush-mirror-yl.webp",
+    "/img/p-brush-mirror-lc.webp"
    ],
    "hide": false,
    "cimg": [
-    0,
     1,
     2,
-    3
+    3,
+    4
+   ],
+   "cthumb": [
+    "/img/p-brush-mirror-s0.webp",
+    "/img/p-brush-mirror-s1.webp",
+    "/img/p-brush-mirror-s2.webp",
+    "/img/p-brush-mirror-s3.webp"
    ]
   },
   {
@@ -422,13 +459,14 @@
     "مقاس واحد": null
    },
    "img": [
-    "/img/s-clips-red.webp",
-    "/img/clips-red-a.webp",
-    "/img/clips-red-b.webp"
+    "/img/p-clips-red-m.webp"
    ],
    "hide": false,
    "cimg": [
     0
+   ],
+   "cthumb": [
+    "/img/p-clips-red-s0.webp"
    ]
   },
   {
@@ -449,18 +487,20 @@
     "مقاس واحد": null
    },
    "img": [
-    "/img/s-ring-animals.webp",
-    "/img/s-ring-sweets.webp",
-    "/img/s-ring-flowers.webp",
-    "/img/s-ring-dolls.webp",
-    "/img/ring-kids.webp"
+    "/img/p-ring-kids-m.webp"
    ],
    "hide": false,
    "cimg": [
     0,
-    1,
-    2,
-    3
+    0,
+    0,
+    0
+   ],
+   "cthumb": [
+    "/img/p-ring-kids-s0.webp",
+    "/img/p-ring-kids-s1.webp",
+    "/img/p-ring-kids-s2.webp",
+    "/img/p-ring-kids-s3.webp"
    ]
   },
   {
@@ -470,7 +510,7 @@
    "cat": "باكات",
    "price": 150,
    "was": null,
-   "desc": "كيس فيه بوندو طري ما يقطعش الشعر، للمدرسة ولكل يوم. السومة للكيس. تصاور البنات للتوضيح برك.",
+   "desc": "كيس فيه بوندو طري ما يقطعش الشعر، للمدرسة ولكل يوم. السومة للكيس. تصويرة الشعر للتوضيح برك.",
    "colors": [
     "ملوّن",
     "أسود وأبيض"
@@ -479,14 +519,18 @@
     "مقاس واحد": null
    },
    "img": [
-    "/img/s-bag-col.webp",
-    "/img/s-bag-bw.webp",
-    "/img/d-bag-girl.webp"
+    "/img/p-bondo-bag-m.webp",
+    "/img/p-bondo-bag-w.webp",
+    "/img/p-bondo-bag-bw.webp"
    ],
    "hide": false,
    "cimg": [
     0,
-    1
+    2
+   ],
+   "cthumb": [
+    "/img/p-bondo-bag-s0.webp",
+    "/img/p-bondo-bag-s1.webp"
    ]
   },
   {
@@ -496,7 +540,7 @@
    "cat": "مشابك",
    "price": 250,
    "was": null,
-   "desc": "فيونكة كبيرة بقماش ساتان يلمع، للمناسبات ولكل يوم. السومة للحبة. تصاور البنات للتوضيح برك.",
+   "desc": "فيونكة كبيرة بقماش ساتان يلمع، للمناسبات ولكل يوم. السومة للحبة.",
    "colors": [
     "أحمر",
     "أسود",
@@ -507,21 +551,23 @@
     "مقاس واحد": null
    },
    "img": [
-    "/img/s-satinbow-red.webp",
-    "/img/s-satinbow-black.webp",
-    "/img/s-satinbow-cream.webp",
-    "/img/s-satinbow-brown.webp",
-    "/img/s-satinbow-girl-red.webp",
-    "/img/s-satinbow-girl-black.webp",
-    "/img/s-satinbow-girl-cream.webp",
-    "/img/s-satinbow-girl-brown.webp"
+    "/img/p-bow-satin-m.webp",
+    "/img/p-bow-satin-rd.webp",
+    "/img/p-bow-satin-cr.webp",
+    "/img/p-bow-satin-br.webp"
    ],
    "hide": false,
    "cimg": [
-    0,
     1,
+    0,
     2,
     3
+   ],
+   "cthumb": [
+    "/img/p-bow-satin-s0.webp",
+    "/img/p-bow-satin-s1.webp",
+    "/img/p-bow-satin-s2.webp",
+    "/img/p-bow-satin-s3.webp"
    ]
   },
   {
@@ -540,14 +586,18 @@
     "مقاس واحد": null
    },
    "img": [
-    "/img/s-hband-beige.webp",
-    "/img/s-hband-white.webp",
-    "/img/d-hband-white.webp"
+    "/img/p-band-heart-m.webp",
+    "/img/p-band-heart-bg.webp",
+    "/img/p-band-heart-wh.webp"
    ],
    "hide": false,
    "cimg": [
-    0,
-    1
+    1,
+    2
+   ],
+   "cthumb": [
+    "/img/p-band-heart-s0.webp",
+    "/img/p-band-heart-s1.webp"
    ]
   },
   {
@@ -568,18 +618,21 @@
     "مقاس واحد": null
    },
    "img": [
-    "/img/s-comb-lilac.webp",
-    "/img/s-comb-blue.webp",
-    "/img/s-comb-pink.webp",
-    "/img/s-comb-clear.webp",
-    "/img/r-comb.webp"
+    "/img/p-comb-mirror-m.webp",
+    "/img/p-comb-mirror-cl.webp"
    ],
    "hide": false,
    "cimg": [
     0,
-    1,
-    2,
-    3
+    0,
+    0,
+    1
+   ],
+   "cthumb": [
+    "/img/p-comb-mirror-s0.webp",
+    "/img/p-comb-mirror-s1.webp",
+    "/img/p-comb-mirror-s2.webp",
+    "/img/p-comb-mirror-s3.webp"
    ]
   },
   {
@@ -589,7 +642,7 @@
    "cat": "مشابك",
    "price": 200,
    "was": null,
-   "desc": "6 كرابات صغار بـ 6 ألوان في كارطة وحدة. اختاري الشكل. السومة للكارطة كاملة. تصاور البنات للتوضيح برك.",
+   "desc": "6 كرابات صغار بـ 6 ألوان في كارطة وحدة. اختاري الشكل. السومة للكارطة كاملة. تصويرة الشعر للتوضيح برك.",
    "colors": [
     "مموّج",
     "وردة",
@@ -599,16 +652,21 @@
     "مقاس واحد": null
    },
    "img": [
-    "/img/s-claw6-wave.webp",
-    "/img/s-claw6-flower.webp",
-    "/img/s-claw6-curve.webp",
-    "/img/s-claw6-girl.webp"
+    "/img/p-claws-6-wv.webp",
+    "/img/p-claws-6-fl.webp",
+    "/img/p-claws-6-ar.webp",
+    "/img/p-claws-6-w.webp"
    ],
    "hide": false,
    "cimg": [
     0,
     1,
     2
+   ],
+   "cthumb": [
+    "/img/p-claws-6-s0.webp",
+    "/img/p-claws-6-s1.webp",
+    "/img/p-claws-6-s2.webp"
    ]
   },
   {
@@ -618,7 +676,7 @@
    "cat": "مشابك",
    "price": 150,
    "was": null,
-   "desc": "فيونكتين صغار بقماش شفاف يلمع. الموديل يجي سادة ولا بحجرة في الوسط، حسب الموجود. السومة للزوج. تصاور البنات للتوضيح برك.",
+   "desc": "فيونكتين صغار بقماش شفاف يلمع. الموديل يجي سادة ولا بحجرة في الوسط، حسب الموجود. السومة للزوج.",
    "colors": [
     "أبيض",
     "كريمي"
@@ -627,15 +685,18 @@
     "مقاس واحد": null
    },
    "img": [
-    "/img/s-glit-white.webp",
-    "/img/s-glit-cream.webp",
-    "/img/s-glit-girl-white.webp",
-    "/img/s-glit-girl-cream.webp"
+    "/img/p-bow-glitter-m.webp",
+    "/img/p-bow-glitter-wh.webp",
+    "/img/p-bow-glitter-cr.webp"
    ],
    "hide": false,
    "cimg": [
-    0,
-    1
+    1,
+    2
+   ],
+   "cthumb": [
+    "/img/p-bow-glitter-s0.webp",
+    "/img/p-bow-glitter-s1.webp"
    ]
   },
   {
@@ -645,7 +706,7 @@
    "cat": "مشابك",
    "price": 250,
    "was": null,
-   "desc": "مساكين على شكل فيونكة بقماش تويد يلمع، في الوسط وردة بلؤلؤة. السومة للزوج. تصاور البنات للتوضيح برك.",
+   "desc": "مساكين على شكل فيونكة بقماش تويد يلمع، في الوسط وردة بلؤلؤة. السومة للزوج.",
    "colors": [
     "بني",
     "أبيض وذهبي"
@@ -654,17 +715,18 @@
     "مقاس واحد": null
    },
    "img": [
-    "/img/s-tweed-brown.webp",
-    "/img/s-tweed-white.webp",
-    "/img/s-tweed-girl-brown.webp",
-    "/img/s-tweed-girl-white.webp",
-    "/img/r-tweed.webp",
-    "/img/r-tweed2.webp"
+    "/img/p-clip-tweed-m.webp",
+    "/img/p-clip-tweed-br.webp",
+    "/img/p-clip-tweed-wh.webp"
    ],
    "hide": false,
    "cimg": [
-    0,
-    1
+    1,
+    2
+   ],
+   "cthumb": [
+    "/img/p-clip-tweed-s0.webp",
+    "/img/p-clip-tweed-s1.webp"
    ]
   },
   {
@@ -674,7 +736,7 @@
    "cat": "مشابك",
    "price": 300,
    "was": null,
-   "desc": "وردتين كبار بقماش تويد وفي الوسط لؤلؤة. السومة للزوج. تصاور البنات للتوضيح برك.",
+   "desc": "وردتين كبار بقماش تويد وفي الوسط لؤلؤة. السومة للزوج.",
    "colors": [
     "بني",
     "أبيض وذهبي"
@@ -683,17 +745,18 @@
     "مقاس واحد": null
    },
    "img": [
-    "/img/s-rose2-brown.webp",
-    "/img/s-rose2-white.webp",
-    "/img/s-rose2-girl-brown.webp",
-    "/img/s-rose2-girl-white.webp",
-    "/img/r-rose.webp",
-    "/img/r-rose2.webp"
+    "/img/p-clip-rose-m.webp",
+    "/img/p-clip-rose-br.webp",
+    "/img/p-clip-rose-wh.webp"
    ],
    "hide": false,
    "cimg": [
-    0,
-    1
+    1,
+    2
+   ],
+   "cthumb": [
+    "/img/p-clip-rose-s0.webp",
+    "/img/p-clip-rose-s1.webp"
    ]
   },
   {
@@ -703,7 +766,7 @@
    "cat": "مشابك",
    "price": 250,
    "was": null,
-   "desc": "فيونكة قماش كبيرة، في الوسط زر ذهبي مكتوب عليه Smile. السومة للحبة. تصاور البنات للتوضيح برك.",
+   "desc": "فيونكة قماش كبيرة، في الوسط زر ذهبي مكتوب عليه Smile. السومة للحبة.",
    "colors": [
     "أسود",
     "كريمي"
@@ -712,15 +775,18 @@
     "مقاس واحد": null
    },
    "img": [
-    "/img/s-smile-black.webp",
-    "/img/s-smile-cream.webp",
-    "/img/s-smile-girl-black.webp",
-    "/img/s-smile-girl-cream.webp"
+    "/img/p-bow-smile-m.webp",
+    "/img/p-bow-smile-bk.webp",
+    "/img/p-bow-smile-cr.webp"
    ],
    "hide": false,
    "cimg": [
-    0,
-    1
+    1,
+    2
+   ],
+   "cthumb": [
+    "/img/p-bow-smile-s0.webp",
+    "/img/p-bow-smile-s1.webp"
    ]
   },
   {
@@ -730,7 +796,7 @@
    "cat": "مشابك",
    "price": 300,
    "was": null,
-   "desc": "10 مساكات على شكل نجمة بألوان مخلطة في كارطة وحدة. السومة للكارطة كاملة. التصويرة على الشعر للتوضيح برك. تصاور البنات للتوضيح برك.",
+   "desc": "10 مساكات على شكل نجمة بألوان مخلطة في كارطة وحدة. السومة للكارطة كاملة. التصويرة على الشعر للتوضيح برك. تصويرة الشعر للتوضيح برك.",
    "colors": [
     "ألوان مخلطة"
    ],
@@ -738,13 +804,15 @@
     "مقاس واحد": null
    },
    "img": [
-    "/img/s-star10.webp",
-    "/img/d-star10-girl.webp",
-    "/img/d-star10-a.webp"
+    "/img/p-stars-10-m.webp",
+    "/img/p-stars-10-w.webp"
    ],
    "hide": false,
    "cimg": [
     0
+   ],
+   "cthumb": [
+    "/img/p-stars-10-s0.webp"
    ]
   },
   {
@@ -754,7 +822,7 @@
    "cat": "باكات",
    "price": 200,
    "was": null,
-   "desc": "في كارطة وحدة: 4 كرابات نجوم صغار، زوج شوشوات بالورد والفواكه، ومساك فيونكة كبير. السومة للكارطة كاملة. تصاور البنات للتوضيح برك.",
+   "desc": "في كارطة وحدة: 4 كرابات نجوم صغار، زوج شوشوات بالورد والفواكه، ومساك فيونكة كبير. السومة للكارطة كاملة.",
    "colors": [
     "برتقالي وأخضر",
     "أصفر وأزرق",
@@ -765,18 +833,25 @@
     "مقاس واحد": null
    },
    "img": [
-    "/img/s-mix-1.webp",
-    "/img/s-mix-2.webp",
-    "/img/s-mix-3.webp",
-    "/img/s-mix-4.webp",
-    "/img/s-mix-girl.webp"
+    "/img/p-card-girls-m.webp",
+    "/img/p-card-girls-c1.webp",
+    "/img/p-card-girls-c2.webp",
+    "/img/p-card-girls-c3.webp",
+    "/img/p-card-girls-c4.webp",
+    "/img/p-card-girls-x.webp"
    ],
    "hide": false,
    "cimg": [
-    0,
     1,
     2,
-    3
+    3,
+    4
+   ],
+   "cthumb": [
+    "/img/p-card-girls-s0.webp",
+    "/img/p-card-girls-s1.webp",
+    "/img/p-card-girls-s2.webp",
+    "/img/p-card-girls-s3.webp"
    ]
   },
   {
@@ -786,7 +861,7 @@
    "cat": "مشابك",
    "price": 300,
    "was": null,
-   "desc": "4 قطع في كارطة: زوج كرابات بحب الملوك، وزوج فيونكات قطيفة. السومة للكارطة كاملة. تصاور البنات للتوضيح برك.",
+   "desc": "4 قطع في كارطة: زوج كرابات بحب الملوك، وزوج فيونكات قطيفة. السومة للكارطة كاملة.",
    "colors": [
     "أحمر"
    ],
@@ -794,12 +869,15 @@
     "مقاس واحد": null
    },
    "img": [
-    "/img/s-cherry.webp",
-    "/img/s-cherry-girl.webp"
+    "/img/p-claw-cherry-m.webp",
+    "/img/p-claw-cherry-a.webp"
    ],
    "hide": false,
    "cimg": [
     0
+   ],
+   "cthumb": [
+    "/img/p-claw-cherry-s0.webp"
    ]
   },
   {
@@ -809,7 +887,7 @@
    "cat": "مشابك",
    "price": 200,
    "was": null,
-   "desc": "3 قطع قطيفة: زوج أرانب بفيونكة ونجمة تلمع، ومساك طويل. السومة للطقم كامل. تصاور البنات للتوضيح برك.",
+   "desc": "3 قطع قطيفة: زوج أرانب بفيونكة ونجمة تلمع، ومساك طويل. السومة للطقم كامل.",
    "colors": [
     "بني",
     "أبيض",
@@ -821,21 +899,26 @@
     "مقاس واحد": null
    },
    "img": [
-    "/img/s-bunny-brown.webp",
-    "/img/s-bunny-white.webp",
-    "/img/s-bunny-black.webp",
-    "/img/s-bunny-pink.webp",
-    "/img/s-bunny-grey.webp",
-    "/img/s-bunny-girl.webp",
-    "/img/r-bunny.webp"
+    "/img/p-clip-bunny-m.webp",
+    "/img/p-clip-bunny-br.webp",
+    "/img/p-clip-bunny-wh.webp",
+    "/img/p-clip-bunny-pk.webp",
+    "/img/p-clip-bunny-gy.webp"
    ],
    "hide": false,
    "cimg": [
-    0,
     1,
     2,
+    0,
     3,
     4
+   ],
+   "cthumb": [
+    "/img/p-clip-bunny-s0.webp",
+    "/img/p-clip-bunny-s1.webp",
+    "/img/p-clip-bunny-s2.webp",
+    "/img/p-clip-bunny-s3.webp",
+    "/img/p-clip-bunny-s4.webp"
    ]
   },
   {
@@ -856,19 +939,24 @@
     "مقاس واحد": null
    },
    "img": [
-    "/img/s-trio-black.webp",
-    "/img/s-trio-brown.webp",
-    "/img/s-trio-cream.webp",
-    "/img/s-trio-beige.webp",
-    "/img/r-trio.webp",
-    "/img/r-trio-cream.webp"
+    "/img/p-trio-m.webp",
+    "/img/p-trio-bk.webp",
+    "/img/p-trio-br.webp",
+    "/img/p-trio-cr.webp",
+    "/img/p-trio-bg.webp"
    ],
    "hide": false,
    "cimg": [
-    0,
     1,
     2,
-    3
+    3,
+    4
+   ],
+   "cthumb": [
+    "/img/p-trio-s0.webp",
+    "/img/p-trio-s1.webp",
+    "/img/p-trio-s2.webp",
+    "/img/p-trio-s3.webp"
    ]
   },
   {
@@ -878,7 +966,7 @@
    "cat": "مشابك",
    "price": 600,
    "was": null,
-   "desc": "مساكات مخلطين في كارطة وحدة: فرو، كروشي، دبدوب، ورود وسادة. السومة للكارطة كاملة. تصاور البنات للتوضيح برك.",
+   "desc": "مساكات مخلطين في كارطة وحدة: فرو، كروشي، دبدوب، ورود وسادة. السومة للكارطة كاملة.",
    "colors": [
     "بني وبيج"
    ],
@@ -886,12 +974,15 @@
     "مقاس واحد": null
    },
    "img": [
-    "/img/s-ten.webp",
-    "/img/s-ten-girl.webp"
+    "/img/p-clips-10-m.webp",
+    "/img/p-clips-10-a.webp"
    ],
    "hide": false,
    "cimg": [
     0
+   ],
+   "cthumb": [
+    "/img/p-clips-10-s0.webp"
    ]
   },
   {
@@ -912,18 +1003,21 @@
     "36-41": null
    },
    "img": [
-    "/img/s-thick-cream.webp",
-    "/img/s-thick-beige.webp",
-    "/img/s-thick-grey.webp",
-    "/img/s-thick-black.webp",
-    "/img/r-thick.webp"
+    "/img/p-sock-thick-m.webp",
+    "/img/p-sock-thick-cr.webp"
    ],
    "hide": false,
    "cimg": [
-    0,
     1,
-    2,
-    3
+    0,
+    0,
+    0
+   ],
+   "cthumb": [
+    "/img/p-sock-thick-s0.webp",
+    "/img/p-sock-thick-s1.webp",
+    "/img/p-sock-thick-s2.webp",
+    "/img/p-sock-thick-s3.webp"
    ]
   },
   {
@@ -938,24 +1032,30 @@
     "بني بحاشية صفرا",
     "بيج بحاشية بيضا",
     "وردي بحاشية بوردو",
-    "أسود بحاشية بيج"
+    "أسود بحاشية بيج",
+    "بني بحاشية رمادية"
    ],
    "stock": {
     "36-41": null
    },
    "img": [
-    "/img/s-bear-brown.webp",
-    "/img/s-bear-beige.webp",
-    "/img/s-bear-pink.webp",
-    "/img/s-bear-black.webp",
-    "/img/r-bear.webp"
+    "/img/p-sock-bear-m.webp",
+    "/img/p-sock-bear-a.webp"
    ],
    "hide": false,
    "cimg": [
-    0,
     1,
-    2,
-    3
+    1,
+    0,
+    0,
+    0
+   ],
+   "cthumb": [
+    "/img/p-sock-bear-s0.webp",
+    "/img/p-sock-bear-s1.webp",
+    "/img/p-sock-bear-s2.webp",
+    "/img/p-sock-bear-s3.webp",
+    "/img/p-sock-bear-s4.webp"
    ]
   },
   {
@@ -977,20 +1077,22 @@
     "مقاس واحد": null
    },
    "img": [
-    "/img/s-line-beige.webp",
-    "/img/s-line-black.webp",
-    "/img/s-line-pink.webp",
-    "/img/s-line-lilac.webp",
-    "/img/s-line-grey.webp",
-    "/img/r-line.webp"
+    "/img/p-sock-line-m.webp"
    ],
    "hide": false,
    "cimg": [
     0,
-    1,
-    2,
-    3,
-    4
+    0,
+    0,
+    0,
+    0
+   ],
+   "cthumb": [
+    "/img/p-sock-line-s0.webp",
+    "/img/p-sock-line-s1.webp",
+    "/img/p-sock-line-s2.webp",
+    "/img/p-sock-line-s3.webp",
+    "/img/p-sock-line-s4.webp"
    ]
   },
   {
@@ -1012,20 +1114,22 @@
     "مقاس واحد": null
    },
    "img": [
-    "/img/s-kid-white.webp",
-    "/img/s-kid-lilac.webp",
-    "/img/s-kid-brown.webp",
-    "/img/s-kid-grey.webp",
-    "/img/s-kid-black.webp",
-    "/img/r-kid.webp"
+    "/img/p-sock-kid-m.webp"
    ],
    "hide": false,
    "cimg": [
     0,
-    1,
-    2,
-    3,
-    4
+    0,
+    0,
+    0,
+    0
+   ],
+   "cthumb": [
+    "/img/p-sock-kid-s0.webp",
+    "/img/p-sock-kid-s1.webp",
+    "/img/p-sock-kid-s2.webp",
+    "/img/p-sock-kid-s3.webp",
+    "/img/p-sock-kid-s4.webp"
    ]
   },
   {
@@ -1046,18 +1150,20 @@
     "2-4": null
    },
    "img": [
-    "/img/s-baby-grey.webp",
-    "/img/s-baby-pink.webp",
-    "/img/s-baby-fuchsia.webp",
-    "/img/s-baby-white.webp",
-    "/img/r-baby.webp"
+    "/img/p-sock-baby-m.webp"
    ],
    "hide": false,
    "cimg": [
     0,
-    1,
-    2,
-    3
+    0,
+    0,
+    0
+   ],
+   "cthumb": [
+    "/img/p-sock-baby-s0.webp",
+    "/img/p-sock-baby-s1.webp",
+    "/img/p-sock-baby-s2.webp",
+    "/img/p-sock-baby-s3.webp"
    ]
   }
  ],
