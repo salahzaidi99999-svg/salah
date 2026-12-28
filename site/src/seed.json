@@ -78,6 +78,41 @@
    ]
   },
   {
+   "id": "clip-teddy",
+   "dep": "acc",
+   "name": "زوج مساكات بالدبدوب",
+   "cat": "مشابك",
+   "price": 500,
+   "was": null,
+   "desc": "فيونكتين كاروهات منفوخين وحاشية دونتيل، وفي وسط كل وحدة دبدوب بقلب يلمع. هدية شابة للبنات. السومة للزوج. تصاور الطفلة للتوضيح برك.",
+   "colors": [
+    "كريمي",
+    "بيج",
+    "قرميدي",
+    "بني غامق"
+   ],
+   "stock": {
+    "مقاس واحد": null
+   },
+   "img": [
+    "/img/teddy-cream.webp",
+    "/img/teddy-tan.webp",
+    "/img/teddy-rust.webp",
+    "/img/teddy-dark.webp",
+    "/img/teddy-girl-cream.webp",
+    "/img/teddy-girl-tan.webp",
+    "/img/teddy-girl-rust.webp",
+    "/img/teddy-girl-dark.webp"
+   ],
+   "hide": false,
+   "cimg": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
    "id": "bondo-100",
    "dep": "shosho",
    "name": "باك 100 بوندو ملوّن",
