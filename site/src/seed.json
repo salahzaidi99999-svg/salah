@@ -78,6 +78,76 @@
    ]
   },
   {
+   "id": "clip-heart",
+   "dep": "acc",
+   "name": "زوج مساكات فرو بالقلب",
+   "cat": "مشابك",
+   "price": 250,
+   "was": null,
+   "desc": "مساكين فرو رطب، وعلى كل واحد قلب فضي بحجرة وردية. السومة للزوج. تصاور الطفلة للتوضيح برك.",
+   "colors": [
+    "وردي",
+    "بني",
+    "بيج",
+    "أسود"
+   ],
+   "stock": {
+    "مقاس واحد": null
+   },
+   "img": [
+    "/img/heart-pink.webp",
+    "/img/heart-brown.webp",
+    "/img/heart-beige.webp",
+    "/img/heart-black.webp",
+    "/img/heart-girl-pink.webp",
+    "/img/heart-girl-brown.webp",
+    "/img/heart-girl-beige.webp",
+    "/img/heart-girl-black.webp"
+   ],
+   "hide": false,
+   "cimg": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "clip-bow",
+   "dep": "acc",
+   "name": "زوج مساكات فيونكة",
+   "cat": "مشابك",
+   "price": 300,
+   "was": null,
+   "desc": "فيونكتين كبار بقماش شفاف يلمع وحاشية مكشكشة، للمناسبات والأعراس. السومة للزوج. تصاور الطفلة للتوضيح برك.",
+   "colors": [
+    "أحمر",
+    "وردي",
+    "كريمي",
+    "بيج"
+   ],
+   "stock": {
+    "مقاس واحد": null
+   },
+   "img": [
+    "/img/bow2-red.webp",
+    "/img/bow2-pink.webp",
+    "/img/bow2-cream.webp",
+    "/img/bow2-beige.webp",
+    "/img/bow2-girl-red.webp",
+    "/img/bow2-girl-pink.webp",
+    "/img/bow2-girl-cream.webp",
+    "/img/bow2-girl-beige.webp"
+   ],
+   "hide": false,
+   "cimg": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
    "id": "brush-mirror",
    "dep": "acc",
    "name": "مشطة بالمراية",
