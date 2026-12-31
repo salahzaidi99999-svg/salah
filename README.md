@@ -9,3 +9,5 @@
 مثال: «خلي خبير التسويق يحسب لي هامش هذا المنتج».
 
 بحث المنتجات: [bahth-muntajat.md](bahth-muntajat.md)
+
+إكسسوارات الأطفال لرمضان والعيد: [iksiswarat-atfal.md](iksiswarat-atfal.md)
