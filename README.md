@@ -12,3 +12,4 @@
 
 إكسسوارات الأطفال لرمضان والعيد: [iksiswarat-atfal.md](iksiswarat-atfal.md)
 - [مصدر شريط حماية أبواب السيارة](masdar-sharit-abwab.md)
+- [نعل زيادة الطول وكوفري الصلاة](montaj-naal-rafaa.md)
